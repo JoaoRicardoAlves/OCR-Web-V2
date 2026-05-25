@@ -1,0 +1,10 @@
+services:
+  ocr-web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - WEBHOOK_URL=https://n8n-n8n.50okbd.easypanel.host/webhook/2323a3a6-0077-4a92-b060-12a1d9ad1d06
+    volumes:
+      - ./temp_uploads:/app/temp_uploads
+    restart: unless-stopped

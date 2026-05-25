@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR Web - Processamento Inteligente</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/frontend/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Fundo sólido corporativo -->
+
+    <main class="glass-container">
+        <header class="app-header">
+            <div class="logo">
+                <img src="/frontend/logo.png" alt="Internacional Soluções Aduaneiras" class="main-logo">
+            </div>
+            <p>Extração automática de XML e OCR de Faturas</p>
+        </header>
+
+        <form id="uploadForm" class="upload-section">
+            
+            <!-- XML Upload Area -->
+            <div class="upload-card">
+                <div class="card-header">
+                    <i data-lucide="file-spreadsheet" class="card-icon"></i>
+                    <h2>Planilha XML</h2>
+                </div>
+                <div class="drop-zone" id="dropZoneXml">
+                    <input type="file" id="xmlFile" accept=".xml" hidden required>
+                    <i data-lucide="upload-cloud" class="upload-icon"></i>
+                    <p>Arraste o arquivo XML ou <span>clique para selecionar</span></p>
+                    <div class="file-name" id="xmlFileName">Nenhum arquivo selecionado</div>
+                </div>
+            </div>
+
+            <!-- Faturas Upload Area -->
+            <div class="upload-card">
+                <div class="card-header">
+                    <i data-lucide="file-text" class="card-icon"></i>
+                    <h2>Faturas (PDF/Imagens)</h2>
+                </div>
+                <div class="drop-zone" id="dropZoneFaturas">
+                    <input type="file" id="faturasFiles" accept=".pdf,.png,.jpg,.jpeg" multiple hidden required>
+                    <i data-lucide="files" class="upload-icon"></i>
+                    <p>Arraste as faturas ou <span>clique para selecionar</span></p>
+                    <div class="file-name" id="faturasFileNames">Nenhum arquivo selecionado</div>
+                </div>
+            </div>
+
+            <!-- Processo Input Area -->
+            <div class="upload-card" style="padding: 16px 24px;">
+                <div class="card-header" style="margin-bottom: 8px;">
+                    <i data-lucide="folder-open" class="card-icon"></i>
+                    <h2>Processo</h2>
+                </div>
+                <input type="text" id="processoInput" class="custom-input" placeholder="Ex: Processo 2023/001" required>
+            </div>
+
+            <button type="submit" id="submitBtn" class="btn-primary" disabled>
+                <i data-lucide="zap"></i>
+                <span>Processar Documentos</span>
+            </button>
+        </form>
+
+        <!-- Loading State -->
+        <div id="loadingState" class="state-view hidden">
+            <div class="spinner"></div>
+            <h3>Processando...</h3>
+            <p>Realizando OCR e extração de dados. Isso pode levar alguns minutos dependendo do tamanho das faturas.</p>
+        </div>
+
+        <!-- Success State -->
+        <div id="successState" class="state-view hidden">
+            <div class="icon-circle success">
+                <i data-lucide="check"></i>
+            </div>
+            <h3>Processamento Concluído!</h3>
+            <div class="results-stats">
+                <div class="stat-item">
+                    <span class="stat-value" id="statPlanilha">0</span>
+                    <span class="stat-label">Itens na Planilha</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value" id="statFaturas">0</span>
+                    <span class="stat-label">Faturas Lidas</span>
+                </div>
+            </div>
+            <p id="webhookStatusText" class="status-text"></p>
+            <button type="button" id="resetBtn" class="btn-secondary">Processar Novos Arquivos</button>
+        </div>
+
+        <!-- Error State -->
+        <div id="errorState" class="state-view hidden">
+            <div class="icon-circle error">
+                <i data-lucide="x"></i>
+            </div>
+            <h3>Falha no Processamento</h3>
+            <p id="errorText">Ocorreu um erro desconhecido.</p>
+            <button type="button" id="retryBtn" class="btn-secondary">Tentar Novamente</button>
+        </div>
+
+    </main>
+
+    <script src="/frontend/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
