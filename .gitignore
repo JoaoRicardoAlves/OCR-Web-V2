@@ -11,3 +11,9 @@ wheels/
 
 # Temp uploads
 temp_uploads/
+
+# Logs
+*.log
+
+# Temp data
+dados_extraidos_n8n.json

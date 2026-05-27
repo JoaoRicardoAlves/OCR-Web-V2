@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OCR Web - Processamento Inteligente</title>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/frontend/style.css">
+    <link rel="stylesheet" href="/frontend/style.css?v=1.0.1">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
@@ -19,7 +19,64 @@
             <p>Extração automática de XML e OCR de Faturas</p>
         </header>
 
+        <!-- Painel de Execução Concorrente (Escolha do Usuário) -->
+        <div id="concurrencyAlert" class="ux-alert warning hidden">
+            <div class="alert-header">
+                <i data-lucide="alert-triangle" class="alert-icon"></i>
+                <h3>Execução Concorrente Detectada</h3>
+            </div>
+            <p>Já existe uma execução de OCR em andamento. Deseja finalizar a execução atual para iniciar outra ou continuar acompanhando o processamento?</p>
+            <div class="alert-actions">
+                <button type="button" id="forceCancelBtn" class="btn-danger-sm">
+                    <i data-lucide="x-circle"></i> Finalizar execução em andamento
+                </button>
+                <button type="button" id="continueActiveBtn" class="btn-primary-sm">
+                    <i data-lucide="play-circle"></i> Continuar execução atual
+                </button>
+            </div>
+        </div>
+
+        <!-- Painel de Progresso do OCR (Não-bloqueante) -->
+        <div id="progressAlert" class="ux-alert info hidden">
+            <div class="progress-header">
+                <div class="progress-title-group">
+                    <div class="spinner-sm"></div>
+                    <div>
+                        <h3>OCR em Andamento</h3>
+                        <p class="progress-subtitle">O sistema está processando os documentos.</p>
+                    </div>
+                </div>
+                <button type="button" id="cancelOcrBtn" class="btn-cancel-text" title="Cancelar Execução">
+                    <i data-lucide="x"></i> Finalizar execução
+                </button>
+            </div>
+            <div class="progress-details">
+                <div class="detail-row">
+                    <span class="detail-label">Etapa:</span>
+                    <span class="detail-val" id="progressStep">-</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Arquivo:</span>
+                    <span class="detail-val" id="progressFile">-</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Status:</span>
+                    <span class="detail-val" id="progressMsg">-</span>
+                </div>
+            </div>
+            
+            <!-- Sleek Scrolling Log Console -->
+            <div class="log-console-container">
+                <h4>Logs do Processamento:</h4>
+                <div id="logConsole" class="log-console">
+                    <span class="log-line empty">Aguardando logs...</span>
+                </div>
+            </div>
+        </div>
+
+
         <form id="uploadForm" class="upload-section">
+
             
             <!-- XML Upload Area -->
             <div class="upload-card">
@@ -101,9 +158,20 @@
             <button type="button" id="retryBtn" class="btn-secondary">Tentar Novamente</button>
         </div>
 
+        <!-- Empty State -->
+        <div id="emptyState" class="state-view hidden">
+            <div class="icon-circle warning">
+                <i data-lucide="alert-circle" style="color: #d97706;"></i>
+            </div>
+            <h3>Nenhum Dado Extraído</h3>
+            <p style="max-width: 500px;">Nenhuma informação foi extraída dos documentos enviados. Verifique se os arquivos estão legíveis, se possuem texto ou imagens com qualidade suficiente e tente novamente.</p>
+            <button type="button" id="emptyResetBtn" class="btn-secondary">Tentar Novamente</button>
+        </div>
+
+
     </main>
 
-    <script src="/frontend/script.js"></script>
+    <script src="/frontend/script.js?v=1.0.1"></script>
     <script>
         lucide.createIcons();
     </script>
