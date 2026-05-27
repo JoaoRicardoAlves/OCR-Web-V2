@@ -73,7 +73,7 @@ TESSERACT_CMD = os.environ.get('TESSERACT_CMD', DEFAULT_TESSERACT)
 if TESSERACT_CMD:
     pytesseract.pytesseract.tesseract_cmd = TESSERACT_CMD
 
-WEBHOOK_URL = os.environ.get('WEBHOOK_URL', "https://n8n-n8n.50okbd.easypanel.host/webhook/2323a3a6-0077-4a92-b060-12a1d9ad1d06")
+WEBHOOK_URL = os.environ.get('WEBHOOK_URL', "https://n8n-n8n.50okbd.easypanel.host/webhook/44a610ad-8495-4076-8237-2e9e86dd7a0f")
 
 # ================= FUNÇÕES DE APOIO =================
 
@@ -115,15 +115,27 @@ def extrair_dados_planilha(xml_path, log_list=None):
         worksheets = soup.find_all('Worksheet')
         if len(worksheets) < 2:
             log_event("Planilha XML possui menos de 2 abas (Worksheets). Extração cancelada.", "ERROR", log_list)
-            return []
+            return {"planilha": [], "planilha_agrupada": []}
             
         aba = worksheets[1] 
         log_event(f"Aba identificada para extração: '{aba.get('ss:Name') or 'Aba 2'}'. Lendo linhas...", "INFO", log_list)
         
         dados = []
         for row in aba.find_all('Row'):
-            celulas = [c.get_text().strip() if c.get_text() else "" for c in row.find_all('Data')]
-            dados.append(celulas)
+            row_data = []
+            current_col = 0
+            for cell in row.find_all('Cell'):
+                idx_attr = cell.get('ss:Index')
+                if idx_attr:
+                    col_idx = int(idx_attr) - 1
+                    while current_col < col_idx:
+                        row_data.append("")
+                        current_col += 1
+                val_data = cell.find('Data')
+                val = val_data.get_text().strip() if val_data else ""
+                row_data.append(val)
+                current_col += 1
+            dados.append(row_data)
         
         df_bruto = pd.DataFrame(dados)
         log_event(f"Total de {len(df_bruto)} linhas brutas lidas na planilha.", "INFO", log_list)
@@ -146,20 +158,50 @@ def extrair_dados_planilha(xml_path, log_list=None):
         df['qtd_num'] = df.apply(lambda x: to_number_br(x.get('Quantidade') or x.get('I') or x.get('Qtde')), axis=1)
         df['val_num'] = df.apply(lambda x: to_number_br(x.get('Preco Total') or x.get('L') or x.get('Valor Total')), axis=1)
         df['pes_num'] = df.apply(lambda x: to_number_br(x.get('Peso Total') or x.get('N') or x.get('Peso Líquido')), axis=1)
+        df['invoice_limpo'] = df.apply(lambda x: str(x.get('Invoice') or x.get('Fatura') or x.get('Faturas') or "").strip().upper(), axis=1)
         
         df = df[df['ref_limpa'] != ""].copy()
         log_event(f"Total de {len(df)} linhas válidas com referência limpa após filtragem.", "INFO", log_list)
 
-        agrupado = df.groupby('ref_limpa').agg({
+        agrupado = df.groupby(['invoice_limpo', 'ref_limpa']).agg({
             'qtd_num': 'sum', 
             'val_num': 'sum', 
             'pes_num': 'sum',
             'fabricante_limpo': 'first'
         }).reset_index()
         
-        agrupado.columns = ['referencia', 'quantidade', 'valor', 'peso', 'fabricante']
-        log_event(f"Agrupamento concluído. {len(agrupado)} referências únicas consolidadas.", "INFO", log_list)
-        return agrupado.to_dict(orient='records')
+        agrupado.columns = ['invoice', 'referencia', 'quantidade', 'valor', 'peso', 'fabricante']
+        
+        # Build flat list (Option 1 format)
+        list_flat = agrupado.to_dict(orient='records')
+        
+        # Build grouped list (Option 2 format)
+        grouped_dict = {}
+        for item in list_flat:
+            inv = item["invoice"]
+            item_data = {
+                "referencia": item["referencia"],
+                "quantidade": item["quantidade"],
+                "valor": item["valor"],
+                "peso": item["peso"],
+                "fabricante": item["fabricante"]
+            }
+            if inv not in grouped_dict:
+                grouped_dict[inv] = []
+            grouped_dict[inv].append(item_data)
+            
+        list_grouped = []
+        for inv, items in grouped_dict.items():
+            list_grouped.append({
+                "invoice": inv,
+                "itens": items
+            })
+            
+        log_event(f"Agrupamento concluído. {len(list_flat)} referências por invoice consolidadas em {len(list_grouped)} invoices.", "INFO", log_list)
+        return {
+            "planilha": list_flat,
+            "planilha_agrupada": list_grouped
+        }
         
     except Exception as e:
         log_event(f"Erro ao processar planilha XML {nome_arq}: {e}", "ERROR", log_list)
@@ -238,14 +280,25 @@ def enviar_para_n8n(dados_planilha, dados_faturas, processo, log_list=None):
         current_step="Enviando Webhook",
         message=f"Enviando dados consolidados para o n8n (Processo: {processo})..."
     )
+    
+    # Support Option 3 hybrid structure
+    if isinstance(dados_planilha, dict):
+        planilha_flat = dados_planilha.get("planilha", [])
+        planilha_grouped = dados_planilha.get("planilha_agrupada", [])
+    else:
+        planilha_flat = dados_planilha
+        planilha_grouped = []
+        
     payload = {
         "processo": processo,
         "data": {
-            "planilha": dados_planilha,
+            "planilha": planilha_flat,
+            "planilha_agrupada": planilha_grouped,
             "faturas": dados_faturas
         }
     }
-    log_event(f"Preparando envio para o n8n. Payload: {len(dados_planilha)} itens da planilha e {len(dados_faturas)} faturas.", "INFO", log_list)
+    
+    log_event(f"Preparando envio para o n8n. Payload: {len(planilha_flat)} itens da planilha ({len(planilha_grouped)} agrupados por invoice) e {len(dados_faturas)} faturas.", "INFO", log_list)
     log_event(f"Enviando processo '{processo}' para o webhook do n8n...", "INFO", log_list)
 
     

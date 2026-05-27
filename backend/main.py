@@ -71,7 +71,10 @@ def run_ocr_background(session_dir: str, xml_path: str, faturas_paths: List[str]
         
         # Check if empty results
         is_empty = False
-        num_itens_planilha = len(json_planilha)
+        if isinstance(json_planilha, dict):
+            num_itens_planilha = len(json_planilha.get("planilha", []))
+        else:
+            num_itens_planilha = len(json_planilha)
         num_faturas_processadas = len(json_faturas) - len(erros_faturas)
         
         if num_itens_planilha == 0 and num_faturas_processadas == 0:
