@@ -1,0 +1,3040 @@
+{
+    "processo": "teste1610",
+    "data": {
+        "planilha": [
+            {
+                "invoice": "FX011781",
+                "referencia": "K20919B50700A9341",
+                "quantidade": 3.0,
+                "valor": 4239.9,
+                "peso": 1.6217088,
+                "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971A00001597MO",
+                "quantidade": 3.0,
+                "valor": 11650.8,
+                "peso": 4.629,
+                "fabricante": "ZPLUS COMPANY LIMITED,CHINA, REPUBLICA POPULAR,JIANG SU PROVINCE,EX,EX,YAN HUANG AVENUE, LIANSHUI INDUSTRIAL DI,18"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971A00003598RS",
+                "quantidade": 3.0,
+                "valor": 11650.8,
+                "peso": 2.0850543,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971A00005M7200",
+                "quantidade": 6.0,
+                "valor": 20655.6,
+                "peso": 4.1701086,
+                "fabricante": "ZPLUS COMPANY LIMITED,CHINA, REPUBLICA POPULAR,JIANG SU PROVINCE,EX,EX,YAN HUANG AVENUE, LIANSHUI INDUSTRIAL DI,18"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971A00007597WG",
+                "quantidade": 3.0,
+                "valor": 13238.400000000001,
+                "peso": 2.5483998,
+                "fabricante": "SC CONFECTII VASLUI SA,ROMENIA,VASLUI,EX,EX,STR. MARESAL CONSTANTIN PREZAN,11"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971A00016597MO",
+                "quantidade": 4.0,
+                "valor": 13062.0,
+                "peso": 4.9423512,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971A00018597S3",
+                "quantidade": 4.0,
+                "valor": 14831.6,
+                "peso": 2.7800724,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971A00048597X6",
+                "quantidade": 7.0,
+                "valor": 17297.0,
+                "peso": 3.4799800000000003,
+                "fabricante": "GELEMAX COM SRLSTR,ROMENIA,BUHUSI,EX,EX,LIBERTATII,36A"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971A00050539X6",
+                "quantidade": 6.0,
+                "valor": 19068.0,
+                "peso": 4.4017818,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971G00001598RR",
+                "quantidade": 3.0,
+                "valor": 12182.099999999999,
+                "peso": 2.0850543,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971G0001054AL0",
+                "quantidade": 3.0,
+                "valor": 7413.0,
+                "peso": 1.6912107,
+                "fabricante": "GELEMAX COM SRLSTR,ROMENIA,BUHUSI,EX,EX,LIBERTATII,36A"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20971G000115966Y",
+                "quantidade": 5.0,
+                "valor": 13240.5,
+                "peso": 2.8186845,
+                "fabricante": "SC CONFECTII VASLUI SA,ROMENIA,VASLUI,EX,EX,STR. MARESAL CONSTANTIN PREZAN,11"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20972G00001597MO",
+                "quantidade": 4.0,
+                "valor": 8475.6,
+                "peso": 2.625624,
+                "fabricante": "ZPLUS COMPANY LIMITED,CHINA, REPUBLICA POPULAR,JIANG SU PROVINCE,EX,EX,YAN HUANG AVENUE, LIANSHUI INDUSTRIAL DI,18"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20972G00003598RR",
+                "quantidade": 1.0,
+                "valor": 2383.5,
+                "peso": 0.656406,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20972G00009M7200",
+                "quantidade": 5.0,
+                "valor": 11039.0,
+                "peso": 4.247332999999999,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978C0000189AW1",
+                "quantidade": 9.0,
+                "valor": 4302.900000000001,
+                "peso": 1.7375454,
+                "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978C0000989AZ9",
+                "quantidade": 6.0,
+                "valor": 3292.7999999999997,
+                "peso": 1.6098,
+                "fabricante": "MEBA TEKSTIL SANAYI VE,TURQUIA,KAGITHANE,EX,EX,GURSEL MAHALLESI YESILTEPE SOKAK ER ERG,34"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978C0001189AZ9",
+                "quantidade": 4.0,
+                "valor": 1912.4,
+                "peso": 0.7722424,
+                "fabricante": "MEBA TEKSTIL SANAYI VE,TURQUIA,KAGITHANE,EX,EX,GURSEL MAHALLESI YESILTEPE SOKAK ER ERG,34"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978D0000189AW1",
+                "quantidade": 3.0,
+                "valor": 2070.6000000000004,
+                "peso": 0.9730254,
+                "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G00001809EG",
+                "quantidade": 4.0,
+                "valor": 5087.6,
+                "peso": 1.0193596,
+                "fabricante": "ANGLOTEX LDA,PORTUGAL,BRAGA,EX,EX,PARQUE INDUSTRIAL DE CELEIROS,2"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G00002809EG",
+                "quantidade": 12.0,
+                "valor": 16741.199999999997,
+                "peso": 6.94992,
+                "fabricante": "ANGLOTEX LDA,PORTUGAL,BRAGA,EX,EX,PARQUE INDUSTRIAL DE CELEIROS,2"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G0000989B08",
+                "quantidade": 6.0,
+                "valor": 10487.400000000001,
+                "peso": 5.619960000000001,
+                "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G0001580093",
+                "quantidade": 7.0,
+                "valor": 4949.0,
+                "peso": 3.10996,
+                "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G0001989AK8",
+                "quantidade": 14.0,
+                "valor": 21011.2,
+                "peso": 13.41998,
+                "fabricante": "TIEFFE 84 S.R.L.,ROMENIA,IALOMITA,EX,EX,STR. CALARASI,505"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G00020899JO",
+                "quantidade": 2.0,
+                "valor": 1414.0,
+                "peso": 0.4324556,
+                "fabricante": "FORTIUSTEX,PORTUGAL,MATOSINHOS,EX,EX,RUA DE RECAREI,1035"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G00021899JO",
+                "quantidade": 6.0,
+                "valor": 4880.4,
+                "peso": 1.92,
+                "fabricante": "FORTIUSTEX,PORTUGAL,MATOSINHOS,EX,EX,RUA DE RECAREI,1035"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G0002380093",
+                "quantidade": 11.0,
+                "valor": 10502.8,
+                "peso": 5.24997,
+                "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G0002480093",
+                "quantidade": 24.0,
+                "valor": 23755.199999999997,
+                "peso": 12.03,
+                "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G00027899IG",
+                "quantidade": 12.0,
+                "valor": 20974.8,
+                "peso": 7.7199599999999995,
+                "fabricante": "TIEFFE 84 S.R.L.,ROMENIA,IALOMITA,EX,EX,STR. CALARASI,505"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978G00028899IG",
+                "quantidade": 6.0,
+                "valor": 7316.400000000001,
+                "peso": 4.32,
+                "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978H0000189B08",
+                "quantidade": 5.0,
+                "valor": 4774.0,
+                "peso": 2.5097875,
+                "fabricante": "PIBITEX S.N.C. D BALDISSEROTTO PIERO & C,ITALIA,CONSELVE,EX,EX,VIA QUARTA STRADA,2"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20978P0000189B08",
+                "quantidade": 3.0,
+                "valor": 4132.799999999999,
+                "peso": 1.6680435,
+                "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20979B00002M1124",
+                "quantidade": 5.0,
+                "valor": 9716.0,
+                "peso": 4.65,
+                "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20979B00008C9043",
+                "quantidade": 7.0,
+                "valor": 13602.4,
+                "peso": 6.1999,
+                "fabricante": "MANUFACTURA DE MOTRU SRL,ROMENIA,MOTRU GORJ,EX,EX,STR. SEVERINULUI,17"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20979B00009M1122",
+                "quantidade": 7.0,
+                "valor": 11622.800000000001,
+                "peso": 5.48996,
+                "fabricante": "ORMOTEKS GIYIM SANAYI VE TICARET A.S.,TURQUIA,ERG IS MERKEZI KAGITHANE,EX,EX,GURSEL MAH. KAGITHANE CAD.,2/A"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20979B00010M1122",
+                "quantidade": 12.0,
+                "valor": 20974.800000000003,
+                "peso": 13.759200000000002,
+                "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20979C00002M7730",
+                "quantidade": 10.0,
+                "valor": 17297.0,
+                "peso": 15.069999999999999,
+                "fabricante": "SC ITALIAN KNITWEAR S.R.L,ROMENIA,CRAIOVA,EX,EX,STR.HENRY FORD 1863-1947,34"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20979C00004M1122",
+                "quantidade": 3.0,
+                "valor": 4185.299999999999,
+                "peso": 2.0618871,
+                "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20979F00001M1241",
+                "quantidade": 9.0,
+                "valor": 15731.1,
+                "peso": 8.4492,
+                "fabricante": "DIVINA MODE S.R.L,ITALIA,SAN PROSPERO,EX,EX,VIA TURATI,1/B"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A00001598RR",
+                "quantidade": 2.0,
+                "valor": 8825.6,
+                "peso": 2.0850544,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A00008598E0",
+                "quantidade": 3.0,
+                "valor": 10327.8,
+                "peso": 2.4325635,
+                "fabricante": "INDUSTRIES YIELD S.R.L,ROMENIA,BACAU,EX,EX,SAT SARATA. COM.SARATA E85,KM.281,0"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A00029597ZD",
+                "quantidade": 3.0,
+                "valor": 11650.8,
+                "peso": 2.1545562,
+                "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A00033539X6",
+                "quantidade": 4.0,
+                "valor": 14831.6,
+                "peso": 2.8727416,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A0004089B4W",
+                "quantidade": 3.0,
+                "valor": 9004.8,
+                "peso": 2.1545562,
+                "fabricante": "H&W S.R.L.,ITALIA,GHEDI,EX,EX,VIA CARLO GOLDONI,15"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A000515985N",
+                "quantidade": 5.0,
+                "valor": 21182.0,
+                "peso": 4.87,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A0006153071",
+                "quantidade": 7.0,
+                "valor": 22858.5,
+                "peso": 6.1194,
+                "fabricante": "SC TROTUSTEX SRL,ROMENIA,TARGU TROTUS,EX,EX,STREET GARII,11/3"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A0006353071",
+                "quantidade": 6.0,
+                "valor": 22776.6,
+                "peso": 4.0774398000000005,
+                "fabricante": "PIRTEX COMPANY,ROMENIA,TG JIU,EX,EX,STR. UNIRII SIRET 18-20,20"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20981A000655399D",
+                "quantidade": 3.0,
+                "valor": 11123.7,
+                "peso": 2.4325635,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20982G00001598RR",
+                "quantidade": 2.0,
+                "valor": 4767.0,
+                "peso": 1.4672606,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20982G00007M7656",
+                "quantidade": 2.0,
+                "valor": 6707.4,
+                "peso": 1.8533818,
+                "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20982G000165983S",
+                "quantidade": 2.0,
+                "valor": 5474.0,
+                "peso": 1.7761574,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20985M00003M7490",
+                "quantidade": 1.0,
+                "valor": 1135.4,
+                "peso": 0.7722424,
+                "fabricante": "SC NUOVI ORIZZONTI S.R.L.,ROMENIA,HUNEDOARA,EX,EX,STR. ARMATEI,34"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20985M00005M8316",
+                "quantidade": 1.0,
+                "valor": 872.2,
+                "peso": 0.7722424,
+                "fabricante": "SC NUOVI ORIZZONTI S.R.L.,ROMENIA,HUNEDOARA,EX,EX,STR. ARMATEI,34"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20988G00010899JO",
+                "quantidade": 4.0,
+                "valor": 2828.0,
+                "peso": 0.586904,
+                "fabricante": "FORTIUSTEX,PORTUGAL,MATOSINHOS,EX,EX,RUA DE RECAREI,1035"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20988G0001280093",
+                "quantidade": 4.0,
+                "valor": 3959.2,
+                "peso": 1.1429184,
+                "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20988G0001780093",
+                "quantidade": 6.0,
+                "valor": 7950.599999999999,
+                "peso": 2.55,
+                "fabricante": "TIEFFE 84 S.R.L.,ROMENIA,IALOMITA,EX,EX,STR. CALARASI,505"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20988G0001880093",
+                "quantidade": 7.0,
+                "valor": 9765.699999999999,
+                "peso": 3.2298,
+                "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20988G00019899JO",
+                "quantidade": 4.0,
+                "valor": 3253.6,
+                "peso": 0.5251248,
+                "fabricante": "FORTIUSTEX,PORTUGAL,MATOSINHOS,EX,EX,RUA DE RECAREI,1035"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20988G00022899ML",
+                "quantidade": 3.0,
+                "valor": 4502.4,
+                "peso": 1.0193598,
+                "fabricante": "TIEFFE 84 S.R.L.,ROMENIA,IALOMITA,EX,EX,STR. CALARASI,505"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20988H00003899JO",
+                "quantidade": 2.0,
+                "valor": 1380.4,
+                "peso": 0.293452,
+                "fabricante": "TF REPARTO CUTESEWN,ITALIA,TV,EX,EX,VIA EMILIA,SN"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20988P0000289B08",
+                "quantidade": 4.0,
+                "valor": 4594.8,
+                "peso": 1.7298228,
+                "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20989C00003M7948",
+                "quantidade": 6.0,
+                "valor": 9004.8,
+                "peso": 2.085054,
+                "fabricante": "DIVINA MODE S.R.L,ITALIA,SAN PROSPERO,EX,EX,VIA TURATI,1/B"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K20989F00003A9462",
+                "quantidade": 6.0,
+                "valor": 5838.0,
+                "peso": 2.82,
+                "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+            },
+            {
+                "invoice": "FX011781",
+                "referencia": "K209G1G000035991I",
+                "quantidade": 1.0,
+                "valor": 4766.3,
+                "peso": 0.7181854,
+                "fabricante": "H&W S.R.L.,ITALIA,GHEDI,EX,EX,VIA CARLO GOLDONI,15"
+            },
+            {
+                "invoice": "FX011782",
+                "referencia": "L10911A1090053279",
+                "quantidade": 1.0,
+                "valor": 2034.2,
+                "peso": 0.592,
+                "fabricante": "SARTON LTD,ARMENIA, REPUBLICA DA,VANADZOR,EX,EX,STR. ARSHAKUNIAZ,14/A"
+            },
+            {
+                "invoice": "FX011782",
+                "referencia": "L10918A7030084556",
+                "quantidade": 1.0,
+                "valor": 498.4,
+                "peso": 0.408,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX012426",
+                "referencia": "L20911A00070N0366",
+                "quantidade": 1.0,
+                "valor": 2244.9,
+                "peso": 0.5281967,
+                "fabricante": "SC WILLY IMPEX SRL,ROMENIA,BACAU,EX,EX,STR. ARCADIE SEPTILICI,1-3"
+            },
+            {
+                "invoice": "FX012426",
+                "referencia": "L20919C00009M1113",
+                "quantidade": 1.0,
+                "valor": 1215.9,
+                "peso": 0.564,
+                "fabricante": "VAS-CO TRICOT SRL,ROMENIA,ROMANIA,EX,EX,STRADA VORNICUL URECHE,0"
+            },
+            {
+                "invoice": "FX012426",
+                "referencia": "L20931A00018597YG",
+                "quantidade": 1.0,
+                "valor": 2505.3,
+                "peso": 0.4929836,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX012426",
+                "referencia": "L20931A0007059933",
+                "quantidade": 1.0,
+                "valor": 2505.3,
+                "peso": 0.5986229,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX012426",
+                "referencia": "L20932B00003597YF",
+                "quantidade": 1.0,
+                "valor": 1132.6,
+                "peso": 0.2230164,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX012426",
+                "referencia": "L209B5L00004N0648",
+                "quantidade": 1.0,
+                "valor": 1789.2,
+                "peso": 1.1737704,
+                "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+            },
+            {
+                "invoice": "FX012427",
+                "referencia": "L20933B00004N1162",
+                "quantidade": 1.0,
+                "valor": 903.0,
+                "peso": 0.402,
+                "fabricante": "FRANSTYLE E CO. PLC,BULGARIA, REPUBLICA DA,MONTANA,EX,EX,10 NIKOLA VAPTZAROV STR,05"
+            },
+            {
+                "invoice": "FX012427",
+                "referencia": "L20933G00008539ZD",
+                "quantidade": 1.0,
+                "valor": 1203.3,
+                "peso": 0.366,
+                "fabricante": "GDA S.R.L.,ITALIA,MELPIGNANO,EX,EX,ZONA INDUSTRIALE - MELPIGNANO - 73020 -,00"
+            },
+            {
+                "invoice": "FX012427",
+                "referencia": "L20933G00063N1171",
+                "quantidade": 1.0,
+                "valor": 672.7,
+                "peso": 0.219,
+                "fabricante": "ANTORAF S.R.L.,ITALIA,LOC. PIANE DI FALERONE,EX,EX,VIA SPINETO, 14/O/P,14/O/P"
+            },
+            {
+                "invoice": "FX012427",
+                "referencia": "L209B6F00005N0363",
+                "quantidade": 1.0,
+                "valor": 797.3,
+                "peso": 0.183,
+                "fabricante": "BESTEVER ITALIA DI ALEANDRO MORI,ITALIA,VI,EX,EX,VIA LAGO D ISEO,9"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20911A00053597Y3",
+                "quantidade": 1.0,
+                "valor": 2739.8,
+                "peso": 0.654542,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20911A00070N0366",
+                "quantidade": 1.0,
+                "valor": 2244.9,
+                "peso": 0.475071,
+                "fabricante": "SC WILLY IMPEX SRL,ROMENIA,BACAU,EX,EX,STR. ARCADIE SEPTILICI,1-3"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20911G00005598X1",
+                "quantidade": 2.0,
+                "valor": 4348.4,
+                "peso": 2.111426,
+                "fabricante": "SC OZTASAR SRL,ROMENIA,PAULESTI NOI,EX,EX,STRT. PRINCIPALA,1"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20912F00017599PF",
+                "quantidade": 1.0,
+                "valor": 2121.0,
+                "peso": 0.855127,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20918C0000889AUG",
+                "quantidade": 2.0,
+                "valor": 1239.0,
+                "peso": 0.485628,
+                "fabricante": "MEBA TEKSTIL SANAYI VE,TURQUIA,KAGITHANE,EX,EX,GURSEL MAHALLESI YESILTEPE SOKAK ER ERG,34"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20919C00009M1113",
+                "quantidade": 1.0,
+                "valor": 1215.9,
+                "peso": 0.5069,
+                "fabricante": "VAS-CO TRICOT SRL,ROMENIA,ROMANIA,EX,EX,STRADA VORNICUL URECHE,0"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20931A00018597YG",
+                "quantidade": 2.0,
+                "valor": 5010.6,
+                "peso": 0.886798,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20931A0007059933",
+                "quantidade": 1.0,
+                "valor": 2505.3,
+                "peso": 0.538414,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20932B00003597YF",
+                "quantidade": 2.0,
+                "valor": 2265.2,
+                "peso": 0.40117,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L20932F00018598XP",
+                "quantidade": 2.0,
+                "valor": 2889.6,
+                "peso": 1.097942,
+                "fabricante": "SC CONFECTII INTEGRATE MOLDOVA SRL - CIM,ROMENIA,ROMANIA,EX,EX,STR. BUCIUM,34"
+            },
+            {
+                "invoice": "FX012432",
+                "referencia": "L209B5L00004N0648",
+                "quantidade": 3.0,
+                "valor": 5367.6,
+                "peso": 3.1671389999999997,
+                "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+            },
+            {
+                "invoice": "FX012435",
+                "referencia": "L20913G00016N0830",
+                "quantidade": 2.0,
+                "valor": 516.6,
+                "peso": 0.462,
+                "fabricante": "CALZE ANDRE SRL,ITALIA,BS,EX,EX,VIA VICINA,6"
+            },
+            {
+                "invoice": "FX012435",
+                "referencia": "L20933B00004N1162",
+                "quantidade": 3.0,
+                "valor": 2709.0,
+                "peso": 2.595,
+                "fabricante": "FRANSTYLE E CO. PLC,BULGARIA, REPUBLICA DA,MONTANA,EX,EX,10 NIKOLA VAPTZAROV STR,05"
+            },
+            {
+                "invoice": "FX012435",
+                "referencia": "L20933G00008539ZD",
+                "quantidade": 2.0,
+                "valor": 2406.6,
+                "peso": 0.922884,
+                "fabricante": "GDA S.R.L.,ITALIA,MELPIGNANO,EX,EX,ZONA INDUSTRIALE - MELPIGNANO - 73020 -,00"
+            },
+            {
+                "invoice": "FX012435",
+                "referencia": "L20933G00063N1171",
+                "quantidade": 4.0,
+                "valor": 2690.8,
+                "peso": 2.216,
+                "fabricante": "ANTORAF S.R.L.,ITALIA,LOC. PIANE DI FALERONE,EX,EX,VIA SPINETO, 14/O/P,14/O/P"
+            },
+            {
+                "invoice": "FX012435",
+                "referencia": "L209B4G00180M4522",
+                "quantidade": 2.0,
+                "valor": 1741.6,
+                "peso": 4.614,
+                "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+            },
+            {
+                "invoice": "FX012435",
+                "referencia": "L209B6F00005N0363",
+                "quantidade": 2.0,
+                "valor": 1594.6,
+                "peso": 0.23,
+                "fabricante": "BESTEVER ITALIA DI ALEANDRO MORI,ITALIA,VI,EX,EX,VIA LAGO D ISEO,9"
+            },
+            {
+                "invoice": "FX012939",
+                "referencia": "L109A6A00003M6275",
+                "quantidade": 3.0,
+                "valor": 2459.1000000000004,
+                "peso": 0.3272726,
+                "fabricante": "BORLAND KFT,HUNGRIA, REPUBLICA DA,KEMENESMAGASI,EX,EX,KOSSUTH UTCA 18-20,9522"
+            },
+            {
+                "invoice": "FX012939",
+                "referencia": "L109B6A00003M6275",
+                "quantidade": 3.0,
+                "valor": 2459.1,
+                "peso": 1.8409089,
+                "fabricante": "BORLAND KFT,HUNGRIA, REPUBLICA DA,KEMENESMAGASI,EX,EX,KOSSUTH UTCA 18-20,9522"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L20912C00002599MY",
+                "quantidade": 4.0,
+                "valor": 2690.8,
+                "peso": 1.7719999999999998,
+                "fabricante": "ICS CB-TEX SRL,MOLDAVIA, REPUBLICA DA,R.MOLDOVA,EX,EX,M.BALTI, STR. N. LORGA,13"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L20913B00019598X1",
+                "quantidade": 4.0,
+                "valor": 2828.0,
+                "peso": 3.232,
+                "fabricante": "WAYCAP FACTORY,ITALIA,VE,EX,EX,VIA ACCOPPE' FRATTE,39"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L20913B000210U618",
+                "quantidade": 6.0,
+                "valor": 3599.4,
+                "peso": 6.714,
+                "fabricante": "J&F HEADWEAR CO. LTD,CHINA, REPUBLICA POPULAR,JAINGSU  PROVINCE,EX,EX,3/F FOREIGN TRADE  BUILDING,18- WEST WEN,225009"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L20913B000250U082",
+                "quantidade": 3.0,
+                "valor": 1593.9,
+                "peso": 1.539,
+                "fabricante": "L&FA FASHIONA  ZHANGJIAGANGA  CO. LTD,CHINA, REPUBLICA POPULAR,,A ZHANGJIAGANG,A JIANGSU,EX,EX,A BULDING,A NO.A 889A JIAA TAIA ROAD,100"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L20913G00017599ZK",
+                "quantidade": 3.0,
+                "valor": 1224.3000000000002,
+                "peso": 0.374,
+                "fabricante": "IPOTESI S.R.L.,ITALIA,VILLA GUARDIA,EX,EX,VIA MONTE ROSA,0"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L20933B000075964B",
+                "quantidade": 3.0,
+                "valor": 1913.1,
+                "peso": 1.8188229,
+                "fabricante": "FRANSTYLE E CO. PLC,BULGARIA, REPUBLICA DA,MONTANA,EX,EX,10 NIKOLA VAPTZAROV STR,05"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L20933G00012788WH",
+                "quantidade": 3.0,
+                "valor": 6841.8,
+                "peso": 6.297,
+                "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209A4M00020M9888",
+                "quantidade": 1.0,
+                "valor": 1087.1,
+                "peso": 1.865,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209A4M00120M7208",
+                "quantidade": 14.0,
+                "valor": 14043.4,
+                "peso": 29.842,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209A4M00130M7280",
+                "quantidade": 12.0,
+                "valor": 10886.400000000001,
+                "peso": 22.38,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209A4M00130N0547",
+                "quantidade": 9.0,
+                "valor": 8164.8,
+                "peso": 20.517,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209A4M00190N0565",
+                "quantidade": 3.0,
+                "valor": 2379.3,
+                "peso": 9.327,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209A6H00006M9831",
+                "quantidade": 1.0,
+                "valor": 1009.4,
+                "peso": 0.0,
+                "fabricante": "LAMPA SRL,ITALIA,GRUMELLO DEL MONTE,EX,EX,VIA BRESCIA,33"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209B4F00030M9918",
+                "quantidade": 1.0,
+                "valor": 1211.7,
+                "peso": 1.555,
+                "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209B4G00180M4522",
+                "quantidade": 4.0,
+                "valor": 3483.2,
+                "peso": 6.22,
+                "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209B4G00190M4522",
+                "quantidade": 5.0,
+                "valor": 3734.5,
+                "peso": 7.7749999999999995,
+                "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209B4M00110M7280",
+                "quantidade": 10.0,
+                "valor": 9072.0,
+                "peso": 15.549999999999999,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209B6B00001N0720",
+                "quantidade": 1.0,
+                "valor": 1626.1,
+                "peso": 0.777,
+                "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+            },
+            {
+                "invoice": "FX012940",
+                "referencia": "L209B6F00005N0363",
+                "quantidade": 3.0,
+                "valor": 2391.9,
+                "peso": 1.398,
+                "fabricante": "BESTEVER ITALIA DI ALEANDRO MORI,ITALIA,VI,EX,EX,VIA LAGO D ISEO,9"
+            },
+            {
+                "invoice": "FX013701",
+                "referencia": "L20913B00013N0526",
+                "quantidade": 2.0,
+                "valor": 1591.8,
+                "peso": 0.236,
+                "fabricante": "WAYCAP FACTORY,ITALIA,VE,EX,EX,VIA ACCOPPE' FRATTE,39"
+            },
+            {
+                "invoice": "FX013701",
+                "referencia": "L20913B00020599R5",
+                "quantidade": 4.0,
+                "valor": 2335.2,
+                "peso": 1.177,
+                "fabricante": "J&F HEADWEAR CO. LTD,CHINA, REPUBLICA POPULAR,JAINGSU  PROVINCE,EX,EX,3/F FOREIGN TRADE  BUILDING,18- WEST WEN,225009"
+            },
+            {
+                "invoice": "FX013701",
+                "referencia": "L20913B000250U082",
+                "quantidade": 1.0,
+                "valor": 531.3,
+                "peso": 0.1177192,
+                "fabricante": "L&FA FASHIONA  ZHANGJIAGANGA  CO. LTD,CHINA, REPUBLICA POPULAR,,A ZHANGJIAGANG,A JIANGSU,EX,EX,A BULDING,A NO.A 889A JIAA TAIA ROAD,100"
+            },
+            {
+                "invoice": "FX013701",
+                "referencia": "L20913G00021N0526",
+                "quantidade": 1.0,
+                "valor": 548.8,
+                "peso": 0.107,
+                "fabricante": "PIBITEX S.N.C. D BALDISSEROTTO PIERO & C,ITALIA,CONSELVE,EX,EX,VIA QUARTA STRADA,2"
+            },
+            {
+                "invoice": "FX013701",
+                "referencia": "L20933G00063N1171",
+                "quantidade": 1.0,
+                "valor": 672.7,
+                "peso": 0.128,
+                "fabricante": "ANTORAF S.R.L.,ITALIA,LOC. PIANE DI FALERONE,EX,EX,VIA SPINETO, 14/O/P,14/O/P"
+            },
+            {
+                "invoice": "FX013701",
+                "referencia": "L209A4M00110M9465",
+                "quantidade": 1.0,
+                "valor": 793.1,
+                "peso": 1.284,
+                "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L20913B00013N0526",
+                "quantidade": 4.0,
+                "valor": 3183.6,
+                "peso": 1.2,
+                "fabricante": "WAYCAP FACTORY,ITALIA,VE,EX,EX,VIA ACCOPPE' FRATTE,39"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L20913B00020599R5",
+                "quantidade": 6.0,
+                "valor": 3502.8,
+                "peso": 2.8,
+                "fabricante": "J&F HEADWEAR CO. LTD,CHINA, REPUBLICA POPULAR,JAINGSU  PROVINCE,EX,EX,3/F FOREIGN TRADE  BUILDING,18- WEST WEN,225009"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L20913G00021N0526",
+                "quantidade": 3.0,
+                "valor": 1646.4,
+                "peso": 1.65,
+                "fabricante": "PIBITEX S.N.C. D BALDISSEROTTO PIERO & C,ITALIA,CONSELVE,EX,EX,VIA QUARTA STRADA,2"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209A4M00110M9465",
+                "quantidade": 2.0,
+                "valor": 1586.2,
+                "peso": 4.4,
+                "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209A4M00190M7091",
+                "quantidade": 5.0,
+                "valor": 3965.5,
+                "peso": 11.0,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209A4M00190N0565",
+                "quantidade": 7.0,
+                "valor": 5551.7,
+                "peso": 15.400000000000002,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209B4F00030M9918",
+                "quantidade": 1.0,
+                "valor": 1211.7,
+                "peso": 1.83,
+                "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209B4G00100M9908",
+                "quantidade": 3.0,
+                "valor": 2612.3999999999996,
+                "peso": 5.49,
+                "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209B4G00180M4522",
+                "quantidade": 1.0,
+                "valor": 870.8,
+                "peso": 1.83,
+                "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209B4G00190M4522",
+                "quantidade": 1.0,
+                "valor": 746.9,
+                "peso": 1.83,
+                "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209B4M00090M9465",
+                "quantidade": 2.0,
+                "valor": 1586.2,
+                "peso": 7.34,
+                "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+            },
+            {
+                "invoice": "FX013702",
+                "referencia": "L209B4M00100M7208",
+                "quantidade": 6.0,
+                "valor": 6018.6,
+                "peso": 10.98,
+                "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+            },
+            {
+                "invoice": "FX013703",
+                "referencia": "I10918C7160087296",
+                "quantidade": 2.0,
+                "valor": 581.0,
+                "peso": 0.48,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013704",
+                "referencia": "J10911A1090053279",
+                "quantidade": 1.0,
+                "valor": 1575.7,
+                "peso": 0.5859183,
+                "fabricante": "SARTON LTD,ARMENIA, REPUBLICA DA,VANADZOR,EX,EX,STR. ARSHAKUNIAZ,14/A"
+            },
+            {
+                "invoice": "FX013704",
+                "referencia": "J10918A7030084556",
+                "quantidade": 1.0,
+                "valor": 435.4,
+                "peso": 0.404,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013705",
+                "referencia": "K10938C73200V8058",
+                "quantidade": 2.0,
+                "valor": 714.0,
+                "peso": 0.37,
+                "fabricante": "NEW MARBAS S.P.A.,ROMENIA,TEORMAN,EX,EX,STRADA DUNARI,10"
+            },
+            {
+                "invoice": "FX013706",
+                "referencia": "K20911A0020553333",
+                "quantidade": 1.0,
+                "valor": 3350.2,
+                "peso": 1.399,
+                "fabricante": "ITEX LLC ST.,ARMENIA, REPUBLICA DA,VANADZOR,EX,EX,SHIRAKATSI,17"
+            },
+            {
+                "invoice": "FX013706",
+                "referencia": "K20919B50700A9341",
+                "quantidade": 1.0,
+                "valor": 1413.3,
+                "peso": 0.731,
+                "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+            },
+            {
+                "invoice": "FX013707",
+                "referencia": "L10918A7030084556",
+                "quantidade": 1.0,
+                "valor": 498.4,
+                "peso": 0.39,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013707",
+                "referencia": "L10931A00011597EU",
+                "quantidade": 1.0,
+                "valor": 2252.6,
+                "peso": 0.71,
+                "fabricante": "SC OZTASAR SRL,ROMENIA,PAULESTI NOI,EX,EX,STRT. PRINCIPALA,1"
+            },
+            {
+                "invoice": "FX013707",
+                "referencia": "L10938C73200V8058",
+                "quantidade": 3.0,
+                "valor": 1260.0,
+                "peso": 0.66,
+                "fabricante": "NEW MARBAS S.P.A.,ROMENIA,TEORMAN,EX,EX,STRADA DUNARI,10"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00034595B1",
+                "quantidade": 4.0,
+                "valor": 8131.2,
+                "peso": 1.504,
+                "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00041599M4",
+                "quantidade": 1.0,
+                "valor": 2793.7,
+                "peso": 0.376,
+                "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00048599HB",
+                "quantidade": 3.0,
+                "valor": 6793.5,
+                "peso": 0.903,
+                "fabricante": "SC SUMMER CONF SRL,ROMENIA,BOTOSANI,EX,EX,CALEA NATIONALA,30"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00064598QT",
+                "quantidade": 6.0,
+                "valor": 14536.199999999999,
+                "peso": 3.474,
+                "fabricante": "SC CONFECTII VASLUI SA,ROMENIA,VASLUI,EX,EX,STR. MARESAL CONSTANTIN PREZAN,11"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00065599OD",
+                "quantidade": 2.0,
+                "valor": 6008.8,
+                "peso": 1.204,
+                "fabricante": "SC CONFECTII VASLUI SA,ROMENIA,VASLUI,EX,EX,STR. MARESAL CONSTANTIN PREZAN,11"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00069539ZD",
+                "quantidade": 5.0,
+                "valor": 11879.0,
+                "peso": 2.6319999999999997,
+                "fabricante": "SC OZTASAR SRL,ROMENIA,PAULESTI NOI,EX,EX,STRT. PRINCIPALA,1"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00070N0366",
+                "quantidade": 2.0,
+                "valor": 4489.8,
+                "peso": 0.752,
+                "fabricante": "SC WILLY IMPEX SRL,ROMENIA,BACAU,EX,EX,STR. ARCADIE SEPTILICI,1-3"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00076599IY",
+                "quantidade": 20.0,
+                "valor": 41370.0,
+                "peso": 27.400000000000002,
+                "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A00099597X2",
+                "quantidade": 15.0,
+                "valor": 39753.0,
+                "peso": 8.07,
+                "fabricante": "SC WILLY IMPEX SRL,ROMENIA,BACAU,EX,EX,STR. ARCADIE SEPTILICI,1-3"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A0011054A81",
+                "quantidade": 1.0,
+                "valor": 1414.0,
+                "peso": 0.318,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911A53600539ZD",
+                "quantidade": 31.0,
+                "valor": 92637.3,
+                "peso": 40.7437154,
+                "fabricante": "TRICOTEX S.R.L.,ROMENIA,BACAU,EX,EX,STR. TINERETULUI,2"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911G00004597YW",
+                "quantidade": 6.0,
+                "valor": 14313.599999999999,
+                "peso": 4.51,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911G00015598QT",
+                "quantidade": 5.0,
+                "valor": 17580.5,
+                "peso": 3.5949999999999998,
+                "fabricante": "BIANCOSPINO S.R.L.,ROMENIA,JUD. PRAHOVA,EX,EX,STR. OCINEI, 2B, BREAZA,2B"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20911G00024N0556",
+                "quantidade": 1.0,
+                "valor": 2434.6,
+                "peso": 0.46,
+                "fabricante": "BIANCOSPINO S.R.L.,ROMENIA,JUD. PRAHOVA,EX,EX,STR. OCINEI, 2B, BREAZA,2B"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20912A00015597HE",
+                "quantidade": 6.0,
+                "valor": 7261.799999999999,
+                "peso": 2.604,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20912F00017599PF",
+                "quantidade": 3.0,
+                "valor": 6363.0,
+                "peso": 2.031,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918A0001184556",
+                "quantidade": 4.0,
+                "valor": 1993.6,
+                "peso": 0.668,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918A0001384556",
+                "quantidade": 3.0,
+                "valor": 1858.5,
+                "peso": 0.501,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918B0000189BHR",
+                "quantidade": 3.0,
+                "valor": 2921.1000000000004,
+                "peso": 0.954,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918C0000589B8Q",
+                "quantidade": 2.0,
+                "valor": 1097.6,
+                "peso": 0.3,
+                "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918C0000889AUG",
+                "quantidade": 14.0,
+                "valor": 8673.0,
+                "peso": 5.382000000000001,
+                "fabricante": "MEBA TEKSTIL SANAYI VE,TURQUIA,KAGITHANE,EX,EX,GURSEL MAHALLESI YESILTEPE SOKAK ER ERG,34"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918C0001189AUG",
+                "quantidade": 10.0,
+                "valor": 5838.0,
+                "peso": 2.09,
+                "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918C000398390T",
+                "quantidade": 4.0,
+                "valor": 2052.4,
+                "peso": 0.736,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918C000438390T",
+                "quantidade": 22.0,
+                "valor": 12073.599999999999,
+                "peso": 9.119,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918D0000389AUG",
+                "quantidade": 6.0,
+                "valor": 3927.0,
+                "peso": 3.306,
+                "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918G0000289AUJ",
+                "quantidade": 4.0,
+                "valor": 5588.8,
+                "peso": 2.672,
+                "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918G0001089AUJ",
+                "quantidade": 6.0,
+                "valor": 5842.200000000001,
+                "peso": 4.344,
+                "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20918G0002489BGS",
+                "quantidade": 5.0,
+                "valor": 5309.5,
+                "peso": 2.09,
+                "fabricante": "NEW MARBAS S.P.A.,ROMENIA,TEORMAN,EX,EX,STRADA DUNARI,10"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20919B00003M1131",
+                "quantidade": 2.0,
+                "valor": 4065.6,
+                "peso": 1.57,
+                "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20919B50700A9341",
+                "quantidade": 1.0,
+                "valor": 1467.9,
+                "peso": 0.585,
+                "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20919C00001M1131",
+                "quantidade": 2.0,
+                "valor": 2416.4,
+                "peso": 0.686,
+                "fabricante": "NAVY FASHION TEXTILE,BULGARIA, REPUBLICA DA,PLEVEN,EX,EX,EOOD STORGOZIA,135"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20919C00004M1113",
+                "quantidade": 5.0,
+                "valor": 6076.0,
+                "peso": 2.0250000000000004,
+                "fabricante": "VAS-CO TRICOT SRL,ROMENIA,ROMANIA,EX,EX,STRADA VORNICUL URECHE,0"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20931A00063599N4",
+                "quantidade": 1.0,
+                "valor": 3853.5,
+                "peso": 0.861,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20931A00065597YW",
+                "quantidade": 4.0,
+                "valor": 11242.0,
+                "peso": 1.972,
+                "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20931A00078597YG",
+                "quantidade": 1.0,
+                "valor": 3163.3,
+                "peso": 0.735,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20931A00079599CC",
+                "quantidade": 5.0,
+                "valor": 15816.5,
+                "peso": 4.595000000000001,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20931A00092597YG",
+                "quantidade": 3.0,
+                "valor": 6575.099999999999,
+                "peso": 1.1280000000000001,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20931A00143597Z8",
+                "quantidade": 3.0,
+                "valor": 8962.8,
+                "peso": 2.13,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20931A00148597YW",
+                "quantidade": 6.0,
+                "valor": 16863.0,
+                "peso": 2.958,
+                "fabricante": "BIANCOSPINO S.R.L.,ROMENIA,JUD. PRAHOVA,EX,EX,STR. OCINEI, 2B, BREAZA,2B"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20932A00005598XP",
+                "quantidade": 5.0,
+                "valor": 6744.5,
+                "peso": 3.04,
+                "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20932D00022599S9",
+                "quantidade": 2.0,
+                "valor": 2406.6,
+                "peso": 0.618,
+                "fabricante": "TIM-X GROUP PROFESSIONAL KFT,HUNGRIA, REPUBLICA DA,HAJDUBOSZORMENY,EX,EX,FURDO U.,24"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20932F00002597LG",
+                "quantidade": 1.0,
+                "valor": 1575.7,
+                "peso": 0.543,
+                "fabricante": "FORTUNA SHPK,ALBANIA, REPUBLICA DA,TIRANA,EX,EX,RR. MYSLYM KETA,S/N"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20932F00011597YF",
+                "quantidade": 1.0,
+                "valor": 2121.0,
+                "peso": 0.301,
+                "fabricante": "TIM-X GROUP PROFESSIONAL KFT,HUNGRIA, REPUBLICA DA,HAJDUBOSZORMENY,EX,EX,FURDO U.,24"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20933B00026M4281",
+                "quantidade": 1.0,
+                "valor": 460.6,
+                "peso": 0.0,
+                "fabricante": "TF RIFINITURA MANUALE,ITALIA,TV,EX,EX,VIA EMILIA,19"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20933C00002M4281",
+                "quantidade": 1.0,
+                "valor": 955.5,
+                "peso": 0.309,
+                "fabricante": "TF RIFINITURA MANUALE,ITALIA,TV,EX,EX,VIA EMILIA,19"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20938A0000784720",
+                "quantidade": 2.0,
+                "valor": 1062.6,
+                "peso": 0.25,
+                "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20939B00004M1113",
+                "quantidade": 2.0,
+                "valor": 3396.4,
+                "peso": 0.768,
+                "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20939B00007N0004",
+                "quantidade": 5.0,
+                "valor": 9726.5,
+                "peso": 2.045,
+                "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20939B00008M1367",
+                "quantidade": 1.0,
+                "valor": 1749.3,
+                "peso": 0.368,
+                "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20939B00036M1131",
+                "quantidade": 2.0,
+                "valor": 3232.6,
+                "peso": 0.652,
+                "fabricante": "TUNICOTEX GROUP SARL,TUNISIA,SOLIMAN,EX,EX,ROUTE DE GROMBALIA KM 1,8020"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L20939C00013N0107",
+                "quantidade": 4.0,
+                "valor": 5306.0,
+                "peso": 1.604,
+                "fabricante": "NUOVA CONFEZIONE SRL,ITALIA,MAGGIORE,EX,EX,UNIPERSONALEVIA MONTE ROSA,6"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L209A5D00010N0575",
+                "quantidade": 1.0,
+                "valor": 1708.7,
+                "peso": 0.836,
+                "fabricante": "SC NUOVI ORIZZONTI S.R.L.,ROMENIA,HUNEDOARA,EX,EX,STR. ARMATEI,34"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L209B5I00002M9615",
+                "quantidade": 1.0,
+                "valor": 1789.2,
+                "peso": 0.836,
+                "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+            },
+            {
+                "invoice": "FX013708",
+                "referencia": "L209B5I00002N0682",
+                "quantidade": 1.0,
+                "valor": 1253.7,
+                "peso": 0.836,
+                "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+            },
+            {
+                "invoice": "INVOICE",
+                "referencia": "REFERENCIA2",
+                "quantidade": 0.0,
+                "valor": 0.0,
+                "peso": 0.0,
+                "fabricante": "Fabricante"
+            }
+        ],
+        "planilha_agrupada": [
+            {
+                "invoice": "FX011781",
+                "itens": [
+                    {
+                        "referencia": "K20919B50700A9341",
+                        "quantidade": 3.0,
+                        "valor": 4239.9,
+                        "peso": 1.6217088,
+                        "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+                    },
+                    {
+                        "referencia": "K20971A00001597MO",
+                        "quantidade": 3.0,
+                        "valor": 11650.8,
+                        "peso": 4.629,
+                        "fabricante": "ZPLUS COMPANY LIMITED,CHINA, REPUBLICA POPULAR,JIANG SU PROVINCE,EX,EX,YAN HUANG AVENUE, LIANSHUI INDUSTRIAL DI,18"
+                    },
+                    {
+                        "referencia": "K20971A00003598RS",
+                        "quantidade": 3.0,
+                        "valor": 11650.8,
+                        "peso": 2.0850543,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20971A00005M7200",
+                        "quantidade": 6.0,
+                        "valor": 20655.6,
+                        "peso": 4.1701086,
+                        "fabricante": "ZPLUS COMPANY LIMITED,CHINA, REPUBLICA POPULAR,JIANG SU PROVINCE,EX,EX,YAN HUANG AVENUE, LIANSHUI INDUSTRIAL DI,18"
+                    },
+                    {
+                        "referencia": "K20971A00007597WG",
+                        "quantidade": 3.0,
+                        "valor": 13238.400000000001,
+                        "peso": 2.5483998,
+                        "fabricante": "SC CONFECTII VASLUI SA,ROMENIA,VASLUI,EX,EX,STR. MARESAL CONSTANTIN PREZAN,11"
+                    },
+                    {
+                        "referencia": "K20971A00016597MO",
+                        "quantidade": 4.0,
+                        "valor": 13062.0,
+                        "peso": 4.9423512,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20971A00018597S3",
+                        "quantidade": 4.0,
+                        "valor": 14831.6,
+                        "peso": 2.7800724,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20971A00048597X6",
+                        "quantidade": 7.0,
+                        "valor": 17297.0,
+                        "peso": 3.4799800000000003,
+                        "fabricante": "GELEMAX COM SRLSTR,ROMENIA,BUHUSI,EX,EX,LIBERTATII,36A"
+                    },
+                    {
+                        "referencia": "K20971A00050539X6",
+                        "quantidade": 6.0,
+                        "valor": 19068.0,
+                        "peso": 4.4017818,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20971G00001598RR",
+                        "quantidade": 3.0,
+                        "valor": 12182.099999999999,
+                        "peso": 2.0850543,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20971G0001054AL0",
+                        "quantidade": 3.0,
+                        "valor": 7413.0,
+                        "peso": 1.6912107,
+                        "fabricante": "GELEMAX COM SRLSTR,ROMENIA,BUHUSI,EX,EX,LIBERTATII,36A"
+                    },
+                    {
+                        "referencia": "K20971G000115966Y",
+                        "quantidade": 5.0,
+                        "valor": 13240.5,
+                        "peso": 2.8186845,
+                        "fabricante": "SC CONFECTII VASLUI SA,ROMENIA,VASLUI,EX,EX,STR. MARESAL CONSTANTIN PREZAN,11"
+                    },
+                    {
+                        "referencia": "K20972G00001597MO",
+                        "quantidade": 4.0,
+                        "valor": 8475.6,
+                        "peso": 2.625624,
+                        "fabricante": "ZPLUS COMPANY LIMITED,CHINA, REPUBLICA POPULAR,JIANG SU PROVINCE,EX,EX,YAN HUANG AVENUE, LIANSHUI INDUSTRIAL DI,18"
+                    },
+                    {
+                        "referencia": "K20972G00003598RR",
+                        "quantidade": 1.0,
+                        "valor": 2383.5,
+                        "peso": 0.656406,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20972G00009M7200",
+                        "quantidade": 5.0,
+                        "valor": 11039.0,
+                        "peso": 4.247332999999999,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20978C0000189AW1",
+                        "quantidade": 9.0,
+                        "valor": 4302.900000000001,
+                        "peso": 1.7375454,
+                        "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+                    },
+                    {
+                        "referencia": "K20978C0000989AZ9",
+                        "quantidade": 6.0,
+                        "valor": 3292.7999999999997,
+                        "peso": 1.6098,
+                        "fabricante": "MEBA TEKSTIL SANAYI VE,TURQUIA,KAGITHANE,EX,EX,GURSEL MAHALLESI YESILTEPE SOKAK ER ERG,34"
+                    },
+                    {
+                        "referencia": "K20978C0001189AZ9",
+                        "quantidade": 4.0,
+                        "valor": 1912.4,
+                        "peso": 0.7722424,
+                        "fabricante": "MEBA TEKSTIL SANAYI VE,TURQUIA,KAGITHANE,EX,EX,GURSEL MAHALLESI YESILTEPE SOKAK ER ERG,34"
+                    },
+                    {
+                        "referencia": "K20978D0000189AW1",
+                        "quantidade": 3.0,
+                        "valor": 2070.6000000000004,
+                        "peso": 0.9730254,
+                        "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+                    },
+                    {
+                        "referencia": "K20978G00001809EG",
+                        "quantidade": 4.0,
+                        "valor": 5087.6,
+                        "peso": 1.0193596,
+                        "fabricante": "ANGLOTEX LDA,PORTUGAL,BRAGA,EX,EX,PARQUE INDUSTRIAL DE CELEIROS,2"
+                    },
+                    {
+                        "referencia": "K20978G00002809EG",
+                        "quantidade": 12.0,
+                        "valor": 16741.199999999997,
+                        "peso": 6.94992,
+                        "fabricante": "ANGLOTEX LDA,PORTUGAL,BRAGA,EX,EX,PARQUE INDUSTRIAL DE CELEIROS,2"
+                    },
+                    {
+                        "referencia": "K20978G0000989B08",
+                        "quantidade": 6.0,
+                        "valor": 10487.400000000001,
+                        "peso": 5.619960000000001,
+                        "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+                    },
+                    {
+                        "referencia": "K20978G0001580093",
+                        "quantidade": 7.0,
+                        "valor": 4949.0,
+                        "peso": 3.10996,
+                        "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+                    },
+                    {
+                        "referencia": "K20978G0001989AK8",
+                        "quantidade": 14.0,
+                        "valor": 21011.2,
+                        "peso": 13.41998,
+                        "fabricante": "TIEFFE 84 S.R.L.,ROMENIA,IALOMITA,EX,EX,STR. CALARASI,505"
+                    },
+                    {
+                        "referencia": "K20978G00020899JO",
+                        "quantidade": 2.0,
+                        "valor": 1414.0,
+                        "peso": 0.4324556,
+                        "fabricante": "FORTIUSTEX,PORTUGAL,MATOSINHOS,EX,EX,RUA DE RECAREI,1035"
+                    },
+                    {
+                        "referencia": "K20978G00021899JO",
+                        "quantidade": 6.0,
+                        "valor": 4880.4,
+                        "peso": 1.92,
+                        "fabricante": "FORTIUSTEX,PORTUGAL,MATOSINHOS,EX,EX,RUA DE RECAREI,1035"
+                    },
+                    {
+                        "referencia": "K20978G0002380093",
+                        "quantidade": 11.0,
+                        "valor": 10502.8,
+                        "peso": 5.24997,
+                        "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+                    },
+                    {
+                        "referencia": "K20978G0002480093",
+                        "quantidade": 24.0,
+                        "valor": 23755.199999999997,
+                        "peso": 12.03,
+                        "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+                    },
+                    {
+                        "referencia": "K20978G00027899IG",
+                        "quantidade": 12.0,
+                        "valor": 20974.8,
+                        "peso": 7.7199599999999995,
+                        "fabricante": "TIEFFE 84 S.R.L.,ROMENIA,IALOMITA,EX,EX,STR. CALARASI,505"
+                    },
+                    {
+                        "referencia": "K20978G00028899IG",
+                        "quantidade": 6.0,
+                        "valor": 7316.400000000001,
+                        "peso": 4.32,
+                        "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+                    },
+                    {
+                        "referencia": "K20978H0000189B08",
+                        "quantidade": 5.0,
+                        "valor": 4774.0,
+                        "peso": 2.5097875,
+                        "fabricante": "PIBITEX S.N.C. D BALDISSEROTTO PIERO & C,ITALIA,CONSELVE,EX,EX,VIA QUARTA STRADA,2"
+                    },
+                    {
+                        "referencia": "K20978P0000189B08",
+                        "quantidade": 3.0,
+                        "valor": 4132.799999999999,
+                        "peso": 1.6680435,
+                        "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+                    },
+                    {
+                        "referencia": "K20979B00002M1124",
+                        "quantidade": 5.0,
+                        "valor": 9716.0,
+                        "peso": 4.65,
+                        "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+                    },
+                    {
+                        "referencia": "K20979B00008C9043",
+                        "quantidade": 7.0,
+                        "valor": 13602.4,
+                        "peso": 6.1999,
+                        "fabricante": "MANUFACTURA DE MOTRU SRL,ROMENIA,MOTRU GORJ,EX,EX,STR. SEVERINULUI,17"
+                    },
+                    {
+                        "referencia": "K20979B00009M1122",
+                        "quantidade": 7.0,
+                        "valor": 11622.800000000001,
+                        "peso": 5.48996,
+                        "fabricante": "ORMOTEKS GIYIM SANAYI VE TICARET A.S.,TURQUIA,ERG IS MERKEZI KAGITHANE,EX,EX,GURSEL MAH. KAGITHANE CAD.,2/A"
+                    },
+                    {
+                        "referencia": "K20979B00010M1122",
+                        "quantidade": 12.0,
+                        "valor": 20974.800000000003,
+                        "peso": 13.759200000000002,
+                        "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+                    },
+                    {
+                        "referencia": "K20979C00002M7730",
+                        "quantidade": 10.0,
+                        "valor": 17297.0,
+                        "peso": 15.069999999999999,
+                        "fabricante": "SC ITALIAN KNITWEAR S.R.L,ROMENIA,CRAIOVA,EX,EX,STR.HENRY FORD 1863-1947,34"
+                    },
+                    {
+                        "referencia": "K20979C00004M1122",
+                        "quantidade": 3.0,
+                        "valor": 4185.299999999999,
+                        "peso": 2.0618871,
+                        "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+                    },
+                    {
+                        "referencia": "K20979F00001M1241",
+                        "quantidade": 9.0,
+                        "valor": 15731.1,
+                        "peso": 8.4492,
+                        "fabricante": "DIVINA MODE S.R.L,ITALIA,SAN PROSPERO,EX,EX,VIA TURATI,1/B"
+                    },
+                    {
+                        "referencia": "K20981A00001598RR",
+                        "quantidade": 2.0,
+                        "valor": 8825.6,
+                        "peso": 2.0850544,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20981A00008598E0",
+                        "quantidade": 3.0,
+                        "valor": 10327.8,
+                        "peso": 2.4325635,
+                        "fabricante": "INDUSTRIES YIELD S.R.L,ROMENIA,BACAU,EX,EX,SAT SARATA. COM.SARATA E85,KM.281,0"
+                    },
+                    {
+                        "referencia": "K20981A00029597ZD",
+                        "quantidade": 3.0,
+                        "valor": 11650.8,
+                        "peso": 2.1545562,
+                        "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+                    },
+                    {
+                        "referencia": "K20981A00033539X6",
+                        "quantidade": 4.0,
+                        "valor": 14831.6,
+                        "peso": 2.8727416,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20981A0004089B4W",
+                        "quantidade": 3.0,
+                        "valor": 9004.8,
+                        "peso": 2.1545562,
+                        "fabricante": "H&W S.R.L.,ITALIA,GHEDI,EX,EX,VIA CARLO GOLDONI,15"
+                    },
+                    {
+                        "referencia": "K20981A000515985N",
+                        "quantidade": 5.0,
+                        "valor": 21182.0,
+                        "peso": 4.87,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20981A0006153071",
+                        "quantidade": 7.0,
+                        "valor": 22858.5,
+                        "peso": 6.1194,
+                        "fabricante": "SC TROTUSTEX SRL,ROMENIA,TARGU TROTUS,EX,EX,STREET GARII,11/3"
+                    },
+                    {
+                        "referencia": "K20981A0006353071",
+                        "quantidade": 6.0,
+                        "valor": 22776.6,
+                        "peso": 4.0774398000000005,
+                        "fabricante": "PIRTEX COMPANY,ROMENIA,TG JIU,EX,EX,STR. UNIRII SIRET 18-20,20"
+                    },
+                    {
+                        "referencia": "K20981A000655399D",
+                        "quantidade": 3.0,
+                        "valor": 11123.7,
+                        "peso": 2.4325635,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "K20982G00001598RR",
+                        "quantidade": 2.0,
+                        "valor": 4767.0,
+                        "peso": 1.4672606,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20982G00007M7656",
+                        "quantidade": 2.0,
+                        "valor": 6707.4,
+                        "peso": 1.8533818,
+                        "fabricante": "INDUSTRIES YIELD S.R.L.,ROMENIA,BIS,EX,EX,STRADA TAZLAULUI,7"
+                    },
+                    {
+                        "referencia": "K20982G000165983S",
+                        "quantidade": 2.0,
+                        "valor": 5474.0,
+                        "peso": 1.7761574,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "K20985M00003M7490",
+                        "quantidade": 1.0,
+                        "valor": 1135.4,
+                        "peso": 0.7722424,
+                        "fabricante": "SC NUOVI ORIZZONTI S.R.L.,ROMENIA,HUNEDOARA,EX,EX,STR. ARMATEI,34"
+                    },
+                    {
+                        "referencia": "K20985M00005M8316",
+                        "quantidade": 1.0,
+                        "valor": 872.2,
+                        "peso": 0.7722424,
+                        "fabricante": "SC NUOVI ORIZZONTI S.R.L.,ROMENIA,HUNEDOARA,EX,EX,STR. ARMATEI,34"
+                    },
+                    {
+                        "referencia": "K20988G00010899JO",
+                        "quantidade": 4.0,
+                        "valor": 2828.0,
+                        "peso": 0.586904,
+                        "fabricante": "FORTIUSTEX,PORTUGAL,MATOSINHOS,EX,EX,RUA DE RECAREI,1035"
+                    },
+                    {
+                        "referencia": "K20988G0001280093",
+                        "quantidade": 4.0,
+                        "valor": 3959.2,
+                        "peso": 1.1429184,
+                        "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+                    },
+                    {
+                        "referencia": "K20988G0001780093",
+                        "quantidade": 6.0,
+                        "valor": 7950.599999999999,
+                        "peso": 2.55,
+                        "fabricante": "TIEFFE 84 S.R.L.,ROMENIA,IALOMITA,EX,EX,STR. CALARASI,505"
+                    },
+                    {
+                        "referencia": "K20988G0001880093",
+                        "quantidade": 7.0,
+                        "valor": 9765.699999999999,
+                        "peso": 3.2298,
+                        "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+                    },
+                    {
+                        "referencia": "K20988G00019899JO",
+                        "quantidade": 4.0,
+                        "valor": 3253.6,
+                        "peso": 0.5251248,
+                        "fabricante": "FORTIUSTEX,PORTUGAL,MATOSINHOS,EX,EX,RUA DE RECAREI,1035"
+                    },
+                    {
+                        "referencia": "K20988G00022899ML",
+                        "quantidade": 3.0,
+                        "valor": 4502.4,
+                        "peso": 1.0193598,
+                        "fabricante": "TIEFFE 84 S.R.L.,ROMENIA,IALOMITA,EX,EX,STR. CALARASI,505"
+                    },
+                    {
+                        "referencia": "K20988H00003899JO",
+                        "quantidade": 2.0,
+                        "valor": 1380.4,
+                        "peso": 0.293452,
+                        "fabricante": "TF REPARTO CUTESEWN,ITALIA,TV,EX,EX,VIA EMILIA,SN"
+                    },
+                    {
+                        "referencia": "K20988P0000289B08",
+                        "quantidade": 4.0,
+                        "valor": 4594.8,
+                        "peso": 1.7298228,
+                        "fabricante": "DANI SRL,ITALIA,ACQUARICA,EX,EX,CONTRADA PETRICELLA,166"
+                    },
+                    {
+                        "referencia": "K20989C00003M7948",
+                        "quantidade": 6.0,
+                        "valor": 9004.8,
+                        "peso": 2.085054,
+                        "fabricante": "DIVINA MODE S.R.L,ITALIA,SAN PROSPERO,EX,EX,VIA TURATI,1/B"
+                    },
+                    {
+                        "referencia": "K20989F00003A9462",
+                        "quantidade": 6.0,
+                        "valor": 5838.0,
+                        "peso": 2.82,
+                        "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+                    },
+                    {
+                        "referencia": "K209G1G000035991I",
+                        "quantidade": 1.0,
+                        "valor": 4766.3,
+                        "peso": 0.7181854,
+                        "fabricante": "H&W S.R.L.,ITALIA,GHEDI,EX,EX,VIA CARLO GOLDONI,15"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX011782",
+                "itens": [
+                    {
+                        "referencia": "L10911A1090053279",
+                        "quantidade": 1.0,
+                        "valor": 2034.2,
+                        "peso": 0.592,
+                        "fabricante": "SARTON LTD,ARMENIA, REPUBLICA DA,VANADZOR,EX,EX,STR. ARSHAKUNIAZ,14/A"
+                    },
+                    {
+                        "referencia": "L10918A7030084556",
+                        "quantidade": 1.0,
+                        "valor": 498.4,
+                        "peso": 0.408,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX012426",
+                "itens": [
+                    {
+                        "referencia": "L20911A00070N0366",
+                        "quantidade": 1.0,
+                        "valor": 2244.9,
+                        "peso": 0.5281967,
+                        "fabricante": "SC WILLY IMPEX SRL,ROMENIA,BACAU,EX,EX,STR. ARCADIE SEPTILICI,1-3"
+                    },
+                    {
+                        "referencia": "L20919C00009M1113",
+                        "quantidade": 1.0,
+                        "valor": 1215.9,
+                        "peso": 0.564,
+                        "fabricante": "VAS-CO TRICOT SRL,ROMENIA,ROMANIA,EX,EX,STRADA VORNICUL URECHE,0"
+                    },
+                    {
+                        "referencia": "L20931A00018597YG",
+                        "quantidade": 1.0,
+                        "valor": 2505.3,
+                        "peso": 0.4929836,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20931A0007059933",
+                        "quantidade": 1.0,
+                        "valor": 2505.3,
+                        "peso": 0.5986229,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20932B00003597YF",
+                        "quantidade": 1.0,
+                        "valor": 1132.6,
+                        "peso": 0.2230164,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L209B5L00004N0648",
+                        "quantidade": 1.0,
+                        "valor": 1789.2,
+                        "peso": 1.1737704,
+                        "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX012427",
+                "itens": [
+                    {
+                        "referencia": "L20933B00004N1162",
+                        "quantidade": 1.0,
+                        "valor": 903.0,
+                        "peso": 0.402,
+                        "fabricante": "FRANSTYLE E CO. PLC,BULGARIA, REPUBLICA DA,MONTANA,EX,EX,10 NIKOLA VAPTZAROV STR,05"
+                    },
+                    {
+                        "referencia": "L20933G00008539ZD",
+                        "quantidade": 1.0,
+                        "valor": 1203.3,
+                        "peso": 0.366,
+                        "fabricante": "GDA S.R.L.,ITALIA,MELPIGNANO,EX,EX,ZONA INDUSTRIALE - MELPIGNANO - 73020 -,00"
+                    },
+                    {
+                        "referencia": "L20933G00063N1171",
+                        "quantidade": 1.0,
+                        "valor": 672.7,
+                        "peso": 0.219,
+                        "fabricante": "ANTORAF S.R.L.,ITALIA,LOC. PIANE DI FALERONE,EX,EX,VIA SPINETO, 14/O/P,14/O/P"
+                    },
+                    {
+                        "referencia": "L209B6F00005N0363",
+                        "quantidade": 1.0,
+                        "valor": 797.3,
+                        "peso": 0.183,
+                        "fabricante": "BESTEVER ITALIA DI ALEANDRO MORI,ITALIA,VI,EX,EX,VIA LAGO D ISEO,9"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX012432",
+                "itens": [
+                    {
+                        "referencia": "L20911A00053597Y3",
+                        "quantidade": 1.0,
+                        "valor": 2739.8,
+                        "peso": 0.654542,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20911A00070N0366",
+                        "quantidade": 1.0,
+                        "valor": 2244.9,
+                        "peso": 0.475071,
+                        "fabricante": "SC WILLY IMPEX SRL,ROMENIA,BACAU,EX,EX,STR. ARCADIE SEPTILICI,1-3"
+                    },
+                    {
+                        "referencia": "L20911G00005598X1",
+                        "quantidade": 2.0,
+                        "valor": 4348.4,
+                        "peso": 2.111426,
+                        "fabricante": "SC OZTASAR SRL,ROMENIA,PAULESTI NOI,EX,EX,STRT. PRINCIPALA,1"
+                    },
+                    {
+                        "referencia": "L20912F00017599PF",
+                        "quantidade": 1.0,
+                        "valor": 2121.0,
+                        "peso": 0.855127,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20918C0000889AUG",
+                        "quantidade": 2.0,
+                        "valor": 1239.0,
+                        "peso": 0.485628,
+                        "fabricante": "MEBA TEKSTIL SANAYI VE,TURQUIA,KAGITHANE,EX,EX,GURSEL MAHALLESI YESILTEPE SOKAK ER ERG,34"
+                    },
+                    {
+                        "referencia": "L20919C00009M1113",
+                        "quantidade": 1.0,
+                        "valor": 1215.9,
+                        "peso": 0.5069,
+                        "fabricante": "VAS-CO TRICOT SRL,ROMENIA,ROMANIA,EX,EX,STRADA VORNICUL URECHE,0"
+                    },
+                    {
+                        "referencia": "L20931A00018597YG",
+                        "quantidade": 2.0,
+                        "valor": 5010.6,
+                        "peso": 0.886798,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20931A0007059933",
+                        "quantidade": 1.0,
+                        "valor": 2505.3,
+                        "peso": 0.538414,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20932B00003597YF",
+                        "quantidade": 2.0,
+                        "valor": 2265.2,
+                        "peso": 0.40117,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20932F00018598XP",
+                        "quantidade": 2.0,
+                        "valor": 2889.6,
+                        "peso": 1.097942,
+                        "fabricante": "SC CONFECTII INTEGRATE MOLDOVA SRL - CIM,ROMENIA,ROMANIA,EX,EX,STR. BUCIUM,34"
+                    },
+                    {
+                        "referencia": "L209B5L00004N0648",
+                        "quantidade": 3.0,
+                        "valor": 5367.6,
+                        "peso": 3.1671389999999997,
+                        "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX012435",
+                "itens": [
+                    {
+                        "referencia": "L20913G00016N0830",
+                        "quantidade": 2.0,
+                        "valor": 516.6,
+                        "peso": 0.462,
+                        "fabricante": "CALZE ANDRE SRL,ITALIA,BS,EX,EX,VIA VICINA,6"
+                    },
+                    {
+                        "referencia": "L20933B00004N1162",
+                        "quantidade": 3.0,
+                        "valor": 2709.0,
+                        "peso": 2.595,
+                        "fabricante": "FRANSTYLE E CO. PLC,BULGARIA, REPUBLICA DA,MONTANA,EX,EX,10 NIKOLA VAPTZAROV STR,05"
+                    },
+                    {
+                        "referencia": "L20933G00008539ZD",
+                        "quantidade": 2.0,
+                        "valor": 2406.6,
+                        "peso": 0.922884,
+                        "fabricante": "GDA S.R.L.,ITALIA,MELPIGNANO,EX,EX,ZONA INDUSTRIALE - MELPIGNANO - 73020 -,00"
+                    },
+                    {
+                        "referencia": "L20933G00063N1171",
+                        "quantidade": 4.0,
+                        "valor": 2690.8,
+                        "peso": 2.216,
+                        "fabricante": "ANTORAF S.R.L.,ITALIA,LOC. PIANE DI FALERONE,EX,EX,VIA SPINETO, 14/O/P,14/O/P"
+                    },
+                    {
+                        "referencia": "L209B4G00180M4522",
+                        "quantidade": 2.0,
+                        "valor": 1741.6,
+                        "peso": 4.614,
+                        "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+                    },
+                    {
+                        "referencia": "L209B6F00005N0363",
+                        "quantidade": 2.0,
+                        "valor": 1594.6,
+                        "peso": 0.23,
+                        "fabricante": "BESTEVER ITALIA DI ALEANDRO MORI,ITALIA,VI,EX,EX,VIA LAGO D ISEO,9"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX012939",
+                "itens": [
+                    {
+                        "referencia": "L109A6A00003M6275",
+                        "quantidade": 3.0,
+                        "valor": 2459.1000000000004,
+                        "peso": 0.3272726,
+                        "fabricante": "BORLAND KFT,HUNGRIA, REPUBLICA DA,KEMENESMAGASI,EX,EX,KOSSUTH UTCA 18-20,9522"
+                    },
+                    {
+                        "referencia": "L109B6A00003M6275",
+                        "quantidade": 3.0,
+                        "valor": 2459.1,
+                        "peso": 1.8409089,
+                        "fabricante": "BORLAND KFT,HUNGRIA, REPUBLICA DA,KEMENESMAGASI,EX,EX,KOSSUTH UTCA 18-20,9522"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX012940",
+                "itens": [
+                    {
+                        "referencia": "L20912C00002599MY",
+                        "quantidade": 4.0,
+                        "valor": 2690.8,
+                        "peso": 1.7719999999999998,
+                        "fabricante": "ICS CB-TEX SRL,MOLDAVIA, REPUBLICA DA,R.MOLDOVA,EX,EX,M.BALTI, STR. N. LORGA,13"
+                    },
+                    {
+                        "referencia": "L20913B00019598X1",
+                        "quantidade": 4.0,
+                        "valor": 2828.0,
+                        "peso": 3.232,
+                        "fabricante": "WAYCAP FACTORY,ITALIA,VE,EX,EX,VIA ACCOPPE' FRATTE,39"
+                    },
+                    {
+                        "referencia": "L20913B000210U618",
+                        "quantidade": 6.0,
+                        "valor": 3599.4,
+                        "peso": 6.714,
+                        "fabricante": "J&F HEADWEAR CO. LTD,CHINA, REPUBLICA POPULAR,JAINGSU  PROVINCE,EX,EX,3/F FOREIGN TRADE  BUILDING,18- WEST WEN,225009"
+                    },
+                    {
+                        "referencia": "L20913B000250U082",
+                        "quantidade": 3.0,
+                        "valor": 1593.9,
+                        "peso": 1.539,
+                        "fabricante": "L&FA FASHIONA  ZHANGJIAGANGA  CO. LTD,CHINA, REPUBLICA POPULAR,,A ZHANGJIAGANG,A JIANGSU,EX,EX,A BULDING,A NO.A 889A JIAA TAIA ROAD,100"
+                    },
+                    {
+                        "referencia": "L20913G00017599ZK",
+                        "quantidade": 3.0,
+                        "valor": 1224.3000000000002,
+                        "peso": 0.374,
+                        "fabricante": "IPOTESI S.R.L.,ITALIA,VILLA GUARDIA,EX,EX,VIA MONTE ROSA,0"
+                    },
+                    {
+                        "referencia": "L20933B000075964B",
+                        "quantidade": 3.0,
+                        "valor": 1913.1,
+                        "peso": 1.8188229,
+                        "fabricante": "FRANSTYLE E CO. PLC,BULGARIA, REPUBLICA DA,MONTANA,EX,EX,10 NIKOLA VAPTZAROV STR,05"
+                    },
+                    {
+                        "referencia": "L20933G00012788WH",
+                        "quantidade": 3.0,
+                        "valor": 6841.8,
+                        "peso": 6.297,
+                        "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+                    },
+                    {
+                        "referencia": "L209A4M00020M9888",
+                        "quantidade": 1.0,
+                        "valor": 1087.1,
+                        "peso": 1.865,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    },
+                    {
+                        "referencia": "L209A4M00120M7208",
+                        "quantidade": 14.0,
+                        "valor": 14043.4,
+                        "peso": 29.842,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    },
+                    {
+                        "referencia": "L209A4M00130M7280",
+                        "quantidade": 12.0,
+                        "valor": 10886.400000000001,
+                        "peso": 22.38,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    },
+                    {
+                        "referencia": "L209A4M00130N0547",
+                        "quantidade": 9.0,
+                        "valor": 8164.8,
+                        "peso": 20.517,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    },
+                    {
+                        "referencia": "L209A4M00190N0565",
+                        "quantidade": 3.0,
+                        "valor": 2379.3,
+                        "peso": 9.327,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    },
+                    {
+                        "referencia": "L209A6H00006M9831",
+                        "quantidade": 1.0,
+                        "valor": 1009.4,
+                        "peso": 0.0,
+                        "fabricante": "LAMPA SRL,ITALIA,GRUMELLO DEL MONTE,EX,EX,VIA BRESCIA,33"
+                    },
+                    {
+                        "referencia": "L209B4F00030M9918",
+                        "quantidade": 1.0,
+                        "valor": 1211.7,
+                        "peso": 1.555,
+                        "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+                    },
+                    {
+                        "referencia": "L209B4G00180M4522",
+                        "quantidade": 4.0,
+                        "valor": 3483.2,
+                        "peso": 6.22,
+                        "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+                    },
+                    {
+                        "referencia": "L209B4G00190M4522",
+                        "quantidade": 5.0,
+                        "valor": 3734.5,
+                        "peso": 7.7749999999999995,
+                        "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+                    },
+                    {
+                        "referencia": "L209B4M00110M7280",
+                        "quantidade": 10.0,
+                        "valor": 9072.0,
+                        "peso": 15.549999999999999,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    },
+                    {
+                        "referencia": "L209B6B00001N0720",
+                        "quantidade": 1.0,
+                        "valor": 1626.1,
+                        "peso": 0.777,
+                        "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+                    },
+                    {
+                        "referencia": "L209B6F00005N0363",
+                        "quantidade": 3.0,
+                        "valor": 2391.9,
+                        "peso": 1.398,
+                        "fabricante": "BESTEVER ITALIA DI ALEANDRO MORI,ITALIA,VI,EX,EX,VIA LAGO D ISEO,9"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX013701",
+                "itens": [
+                    {
+                        "referencia": "L20913B00013N0526",
+                        "quantidade": 2.0,
+                        "valor": 1591.8,
+                        "peso": 0.236,
+                        "fabricante": "WAYCAP FACTORY,ITALIA,VE,EX,EX,VIA ACCOPPE' FRATTE,39"
+                    },
+                    {
+                        "referencia": "L20913B00020599R5",
+                        "quantidade": 4.0,
+                        "valor": 2335.2,
+                        "peso": 1.177,
+                        "fabricante": "J&F HEADWEAR CO. LTD,CHINA, REPUBLICA POPULAR,JAINGSU  PROVINCE,EX,EX,3/F FOREIGN TRADE  BUILDING,18- WEST WEN,225009"
+                    },
+                    {
+                        "referencia": "L20913B000250U082",
+                        "quantidade": 1.0,
+                        "valor": 531.3,
+                        "peso": 0.1177192,
+                        "fabricante": "L&FA FASHIONA  ZHANGJIAGANGA  CO. LTD,CHINA, REPUBLICA POPULAR,,A ZHANGJIAGANG,A JIANGSU,EX,EX,A BULDING,A NO.A 889A JIAA TAIA ROAD,100"
+                    },
+                    {
+                        "referencia": "L20913G00021N0526",
+                        "quantidade": 1.0,
+                        "valor": 548.8,
+                        "peso": 0.107,
+                        "fabricante": "PIBITEX S.N.C. D BALDISSEROTTO PIERO & C,ITALIA,CONSELVE,EX,EX,VIA QUARTA STRADA,2"
+                    },
+                    {
+                        "referencia": "L20933G00063N1171",
+                        "quantidade": 1.0,
+                        "valor": 672.7,
+                        "peso": 0.128,
+                        "fabricante": "ANTORAF S.R.L.,ITALIA,LOC. PIANE DI FALERONE,EX,EX,VIA SPINETO, 14/O/P,14/O/P"
+                    },
+                    {
+                        "referencia": "L209A4M00110M9465",
+                        "quantidade": 1.0,
+                        "valor": 793.1,
+                        "peso": 1.284,
+                        "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX013702",
+                "itens": [
+                    {
+                        "referencia": "L20913B00013N0526",
+                        "quantidade": 4.0,
+                        "valor": 3183.6,
+                        "peso": 1.2,
+                        "fabricante": "WAYCAP FACTORY,ITALIA,VE,EX,EX,VIA ACCOPPE' FRATTE,39"
+                    },
+                    {
+                        "referencia": "L20913B00020599R5",
+                        "quantidade": 6.0,
+                        "valor": 3502.8,
+                        "peso": 2.8,
+                        "fabricante": "J&F HEADWEAR CO. LTD,CHINA, REPUBLICA POPULAR,JAINGSU  PROVINCE,EX,EX,3/F FOREIGN TRADE  BUILDING,18- WEST WEN,225009"
+                    },
+                    {
+                        "referencia": "L20913G00021N0526",
+                        "quantidade": 3.0,
+                        "valor": 1646.4,
+                        "peso": 1.65,
+                        "fabricante": "PIBITEX S.N.C. D BALDISSEROTTO PIERO & C,ITALIA,CONSELVE,EX,EX,VIA QUARTA STRADA,2"
+                    },
+                    {
+                        "referencia": "L209A4M00110M9465",
+                        "quantidade": 2.0,
+                        "valor": 1586.2,
+                        "peso": 4.4,
+                        "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+                    },
+                    {
+                        "referencia": "L209A4M00190M7091",
+                        "quantidade": 5.0,
+                        "valor": 3965.5,
+                        "peso": 11.0,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    },
+                    {
+                        "referencia": "L209A4M00190N0565",
+                        "quantidade": 7.0,
+                        "valor": 5551.7,
+                        "peso": 15.400000000000002,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    },
+                    {
+                        "referencia": "L209B4F00030M9918",
+                        "quantidade": 1.0,
+                        "valor": 1211.7,
+                        "peso": 1.83,
+                        "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+                    },
+                    {
+                        "referencia": "L209B4G00100M9908",
+                        "quantidade": 3.0,
+                        "valor": 2612.3999999999996,
+                        "peso": 5.49,
+                        "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+                    },
+                    {
+                        "referencia": "L209B4G00180M4522",
+                        "quantidade": 1.0,
+                        "valor": 870.8,
+                        "peso": 1.83,
+                        "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+                    },
+                    {
+                        "referencia": "L209B4G00190M4522",
+                        "quantidade": 1.0,
+                        "valor": 746.9,
+                        "peso": 1.83,
+                        "fabricante": "MENGHI S.P.A,ITALIA,RECANATI,EX,EX,VIA RODOLFO BUSCHI - 62019,3"
+                    },
+                    {
+                        "referencia": "L209B4M00090M9465",
+                        "quantidade": 2.0,
+                        "valor": 1586.2,
+                        "peso": 7.34,
+                        "fabricante": "LUNA S.R.L.,ITALIA,MONTEGIORGIO,EX,EX,VIA EGIDIO MORANDI,4"
+                    },
+                    {
+                        "referencia": "L209B4M00100M7208",
+                        "quantidade": 6.0,
+                        "valor": 6018.6,
+                        "peso": 10.98,
+                        "fabricante": "GOLDEN STAR COMPANY LTD.,VIETNA,HAI PHONG CITY,EX,EX,ANTRANG T-JUNCTION, ROAD 10 TRUONGSON CO,10"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX013703",
+                "itens": [
+                    {
+                        "referencia": "I10918C7160087296",
+                        "quantidade": 2.0,
+                        "valor": 581.0,
+                        "peso": 0.48,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX013704",
+                "itens": [
+                    {
+                        "referencia": "J10911A1090053279",
+                        "quantidade": 1.0,
+                        "valor": 1575.7,
+                        "peso": 0.5859183,
+                        "fabricante": "SARTON LTD,ARMENIA, REPUBLICA DA,VANADZOR,EX,EX,STR. ARSHAKUNIAZ,14/A"
+                    },
+                    {
+                        "referencia": "J10918A7030084556",
+                        "quantidade": 1.0,
+                        "valor": 435.4,
+                        "peso": 0.404,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX013705",
+                "itens": [
+                    {
+                        "referencia": "K10938C73200V8058",
+                        "quantidade": 2.0,
+                        "valor": 714.0,
+                        "peso": 0.37,
+                        "fabricante": "NEW MARBAS S.P.A.,ROMENIA,TEORMAN,EX,EX,STRADA DUNARI,10"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX013706",
+                "itens": [
+                    {
+                        "referencia": "K20911A0020553333",
+                        "quantidade": 1.0,
+                        "valor": 3350.2,
+                        "peso": 1.399,
+                        "fabricante": "ITEX LLC ST.,ARMENIA, REPUBLICA DA,VANADZOR,EX,EX,SHIRAKATSI,17"
+                    },
+                    {
+                        "referencia": "K20919B50700A9341",
+                        "quantidade": 1.0,
+                        "valor": 1413.3,
+                        "peso": 0.731,
+                        "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX013707",
+                "itens": [
+                    {
+                        "referencia": "L10918A7030084556",
+                        "quantidade": 1.0,
+                        "valor": 498.4,
+                        "peso": 0.39,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    },
+                    {
+                        "referencia": "L10931A00011597EU",
+                        "quantidade": 1.0,
+                        "valor": 2252.6,
+                        "peso": 0.71,
+                        "fabricante": "SC OZTASAR SRL,ROMENIA,PAULESTI NOI,EX,EX,STRT. PRINCIPALA,1"
+                    },
+                    {
+                        "referencia": "L10938C73200V8058",
+                        "quantidade": 3.0,
+                        "valor": 1260.0,
+                        "peso": 0.66,
+                        "fabricante": "NEW MARBAS S.P.A.,ROMENIA,TEORMAN,EX,EX,STRADA DUNARI,10"
+                    }
+                ]
+            },
+            {
+                "invoice": "FX013708",
+                "itens": [
+                    {
+                        "referencia": "L20911A00034595B1",
+                        "quantidade": 4.0,
+                        "valor": 8131.2,
+                        "peso": 1.504,
+                        "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+                    },
+                    {
+                        "referencia": "L20911A00041599M4",
+                        "quantidade": 1.0,
+                        "valor": 2793.7,
+                        "peso": 0.376,
+                        "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+                    },
+                    {
+                        "referencia": "L20911A00048599HB",
+                        "quantidade": 3.0,
+                        "valor": 6793.5,
+                        "peso": 0.903,
+                        "fabricante": "SC SUMMER CONF SRL,ROMENIA,BOTOSANI,EX,EX,CALEA NATIONALA,30"
+                    },
+                    {
+                        "referencia": "L20911A00064598QT",
+                        "quantidade": 6.0,
+                        "valor": 14536.199999999999,
+                        "peso": 3.474,
+                        "fabricante": "SC CONFECTII VASLUI SA,ROMENIA,VASLUI,EX,EX,STR. MARESAL CONSTANTIN PREZAN,11"
+                    },
+                    {
+                        "referencia": "L20911A00065599OD",
+                        "quantidade": 2.0,
+                        "valor": 6008.8,
+                        "peso": 1.204,
+                        "fabricante": "SC CONFECTII VASLUI SA,ROMENIA,VASLUI,EX,EX,STR. MARESAL CONSTANTIN PREZAN,11"
+                    },
+                    {
+                        "referencia": "L20911A00069539ZD",
+                        "quantidade": 5.0,
+                        "valor": 11879.0,
+                        "peso": 2.6319999999999997,
+                        "fabricante": "SC OZTASAR SRL,ROMENIA,PAULESTI NOI,EX,EX,STRT. PRINCIPALA,1"
+                    },
+                    {
+                        "referencia": "L20911A00070N0366",
+                        "quantidade": 2.0,
+                        "valor": 4489.8,
+                        "peso": 0.752,
+                        "fabricante": "SC WILLY IMPEX SRL,ROMENIA,BACAU,EX,EX,STR. ARCADIE SEPTILICI,1-3"
+                    },
+                    {
+                        "referencia": "L20911A00076599IY",
+                        "quantidade": 20.0,
+                        "valor": 41370.0,
+                        "peso": 27.400000000000002,
+                        "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+                    },
+                    {
+                        "referencia": "L20911A00099597X2",
+                        "quantidade": 15.0,
+                        "valor": 39753.0,
+                        "peso": 8.07,
+                        "fabricante": "SC WILLY IMPEX SRL,ROMENIA,BACAU,EX,EX,STR. ARCADIE SEPTILICI,1-3"
+                    },
+                    {
+                        "referencia": "L20911A0011054A81",
+                        "quantidade": 1.0,
+                        "valor": 1414.0,
+                        "peso": 0.318,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20911A53600539ZD",
+                        "quantidade": 31.0,
+                        "valor": 92637.3,
+                        "peso": 40.7437154,
+                        "fabricante": "TRICOTEX S.R.L.,ROMENIA,BACAU,EX,EX,STR. TINERETULUI,2"
+                    },
+                    {
+                        "referencia": "L20911G00004597YW",
+                        "quantidade": 6.0,
+                        "valor": 14313.599999999999,
+                        "peso": 4.51,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20911G00015598QT",
+                        "quantidade": 5.0,
+                        "valor": 17580.5,
+                        "peso": 3.5949999999999998,
+                        "fabricante": "BIANCOSPINO S.R.L.,ROMENIA,JUD. PRAHOVA,EX,EX,STR. OCINEI, 2B, BREAZA,2B"
+                    },
+                    {
+                        "referencia": "L20911G00024N0556",
+                        "quantidade": 1.0,
+                        "valor": 2434.6,
+                        "peso": 0.46,
+                        "fabricante": "BIANCOSPINO S.R.L.,ROMENIA,JUD. PRAHOVA,EX,EX,STR. OCINEI, 2B, BREAZA,2B"
+                    },
+                    {
+                        "referencia": "L20912A00015597HE",
+                        "quantidade": 6.0,
+                        "valor": 7261.799999999999,
+                        "peso": 2.604,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20912F00017599PF",
+                        "quantidade": 3.0,
+                        "valor": 6363.0,
+                        "peso": 2.031,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20918A0001184556",
+                        "quantidade": 4.0,
+                        "valor": 1993.6,
+                        "peso": 0.668,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    },
+                    {
+                        "referencia": "L20918A0001384556",
+                        "quantidade": 3.0,
+                        "valor": 1858.5,
+                        "peso": 0.501,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    },
+                    {
+                        "referencia": "L20918B0000189BHR",
+                        "quantidade": 3.0,
+                        "valor": 2921.1000000000004,
+                        "peso": 0.954,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    },
+                    {
+                        "referencia": "L20918C0000589B8Q",
+                        "quantidade": 2.0,
+                        "valor": 1097.6,
+                        "peso": 0.3,
+                        "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+                    },
+                    {
+                        "referencia": "L20918C0000889AUG",
+                        "quantidade": 14.0,
+                        "valor": 8673.0,
+                        "peso": 5.382000000000001,
+                        "fabricante": "MEBA TEKSTIL SANAYI VE,TURQUIA,KAGITHANE,EX,EX,GURSEL MAHALLESI YESILTEPE SOKAK ER ERG,34"
+                    },
+                    {
+                        "referencia": "L20918C0001189AUG",
+                        "quantidade": 10.0,
+                        "valor": 5838.0,
+                        "peso": 2.09,
+                        "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+                    },
+                    {
+                        "referencia": "L20918C000398390T",
+                        "quantidade": 4.0,
+                        "valor": 2052.4,
+                        "peso": 0.736,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    },
+                    {
+                        "referencia": "L20918C000438390T",
+                        "quantidade": 22.0,
+                        "valor": 12073.599999999999,
+                        "peso": 9.119,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    },
+                    {
+                        "referencia": "L20918D0000389AUG",
+                        "quantidade": 6.0,
+                        "valor": 3927.0,
+                        "peso": 3.306,
+                        "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+                    },
+                    {
+                        "referencia": "L20918G0000289AUJ",
+                        "quantidade": 4.0,
+                        "valor": 5588.8,
+                        "peso": 2.672,
+                        "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+                    },
+                    {
+                        "referencia": "L20918G0001089AUJ",
+                        "quantidade": 6.0,
+                        "valor": 5842.200000000001,
+                        "peso": 4.344,
+                        "fabricante": "SENPA SENTETIK VE PAMUKLU ENT.,TURQUIA,ESENYURT,EX,EX,GIYIM SAN. TIC. VE TURIZM AS,0"
+                    },
+                    {
+                        "referencia": "L20918G0002489BGS",
+                        "quantidade": 5.0,
+                        "valor": 5309.5,
+                        "peso": 2.09,
+                        "fabricante": "NEW MARBAS S.P.A.,ROMENIA,TEORMAN,EX,EX,STRADA DUNARI,10"
+                    },
+                    {
+                        "referencia": "L20919B00003M1131",
+                        "quantidade": 2.0,
+                        "valor": 4065.6,
+                        "peso": 1.57,
+                        "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+                    },
+                    {
+                        "referencia": "L20919B50700A9341",
+                        "quantidade": 1.0,
+                        "valor": 1467.9,
+                        "peso": 0.585,
+                        "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+                    },
+                    {
+                        "referencia": "L20919C00001M1131",
+                        "quantidade": 2.0,
+                        "valor": 2416.4,
+                        "peso": 0.686,
+                        "fabricante": "NAVY FASHION TEXTILE,BULGARIA, REPUBLICA DA,PLEVEN,EX,EX,EOOD STORGOZIA,135"
+                    },
+                    {
+                        "referencia": "L20919C00004M1113",
+                        "quantidade": 5.0,
+                        "valor": 6076.0,
+                        "peso": 2.0250000000000004,
+                        "fabricante": "VAS-CO TRICOT SRL,ROMENIA,ROMANIA,EX,EX,STRADA VORNICUL URECHE,0"
+                    },
+                    {
+                        "referencia": "L20931A00063599N4",
+                        "quantidade": 1.0,
+                        "valor": 3853.5,
+                        "peso": 0.861,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20931A00065597YW",
+                        "quantidade": 4.0,
+                        "valor": 11242.0,
+                        "peso": 1.972,
+                        "fabricante": "MOLLTEX GROUP S.R.L.,MOLDAVIA, REPUBLICA DA,BALTI,EX,EX,MUN. BALTI STR. DECEBAL N. 13 - BALTI -,3100"
+                    },
+                    {
+                        "referencia": "L20931A00078597YG",
+                        "quantidade": 1.0,
+                        "valor": 3163.3,
+                        "peso": 0.735,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20931A00079599CC",
+                        "quantidade": 5.0,
+                        "valor": 15816.5,
+                        "peso": 4.595000000000001,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20931A00092597YG",
+                        "quantidade": 3.0,
+                        "valor": 6575.099999999999,
+                        "peso": 1.1280000000000001,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20931A00143597Z8",
+                        "quantidade": 3.0,
+                        "valor": 8962.8,
+                        "peso": 2.13,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20931A00148597YW",
+                        "quantidade": 6.0,
+                        "valor": 16863.0,
+                        "peso": 2.958,
+                        "fabricante": "BIANCOSPINO S.R.L.,ROMENIA,JUD. PRAHOVA,EX,EX,STR. OCINEI, 2B, BREAZA,2B"
+                    },
+                    {
+                        "referencia": "L20932A00005598XP",
+                        "quantidade": 5.0,
+                        "valor": 6744.5,
+                        "peso": 3.04,
+                        "fabricante": "INDUSTRIES YIELD S.R.L. CALEA MOLDOVEI,ROMENIA,BACAU,EX,EX,CALEA MOLDOVEI,244"
+                    },
+                    {
+                        "referencia": "L20932D00022599S9",
+                        "quantidade": 2.0,
+                        "valor": 2406.6,
+                        "peso": 0.618,
+                        "fabricante": "TIM-X GROUP PROFESSIONAL KFT,HUNGRIA, REPUBLICA DA,HAJDUBOSZORMENY,EX,EX,FURDO U.,24"
+                    },
+                    {
+                        "referencia": "L20932F00002597LG",
+                        "quantidade": 1.0,
+                        "valor": 1575.7,
+                        "peso": 0.543,
+                        "fabricante": "FORTUNA SHPK,ALBANIA, REPUBLICA DA,TIRANA,EX,EX,RR. MYSLYM KETA,S/N"
+                    },
+                    {
+                        "referencia": "L20932F00011597YF",
+                        "quantidade": 1.0,
+                        "valor": 2121.0,
+                        "peso": 0.301,
+                        "fabricante": "TIM-X GROUP PROFESSIONAL KFT,HUNGRIA, REPUBLICA DA,HAJDUBOSZORMENY,EX,EX,FURDO U.,24"
+                    },
+                    {
+                        "referencia": "L20933B00026M4281",
+                        "quantidade": 1.0,
+                        "valor": 460.6,
+                        "peso": 0.0,
+                        "fabricante": "TF RIFINITURA MANUALE,ITALIA,TV,EX,EX,VIA EMILIA,19"
+                    },
+                    {
+                        "referencia": "L20933C00002M4281",
+                        "quantidade": 1.0,
+                        "valor": 955.5,
+                        "peso": 0.309,
+                        "fabricante": "TF RIFINITURA MANUALE,ITALIA,TV,EX,EX,VIA EMILIA,19"
+                    },
+                    {
+                        "referencia": "L20938A0000784720",
+                        "quantidade": 2.0,
+                        "valor": 1062.6,
+                        "peso": 0.25,
+                        "fabricante": "FATEKS GIYIM SAN VE TIC A.S.,TURQUIA,ISTAMBUL,EX,EX,ESENYURT DOGAN ARASLI CAD,5"
+                    },
+                    {
+                        "referencia": "L20939B00004M1113",
+                        "quantidade": 2.0,
+                        "valor": 3396.4,
+                        "peso": 0.768,
+                        "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+                    },
+                    {
+                        "referencia": "L20939B00007N0004",
+                        "quantidade": 5.0,
+                        "valor": 9726.5,
+                        "peso": 2.045,
+                        "fabricante": "ICS STEAUA REDS SA,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,STR. SFATUL TARII,30"
+                    },
+                    {
+                        "referencia": "L20939B00008M1367",
+                        "quantidade": 1.0,
+                        "valor": 1749.3,
+                        "peso": 0.368,
+                        "fabricante": "FTM CODRU SRL,MOLDAVIA, REPUBLICA DA,CHISINAU,EX,EX,VIA SPICULUI,6"
+                    },
+                    {
+                        "referencia": "L20939B00036M1131",
+                        "quantidade": 2.0,
+                        "valor": 3232.6,
+                        "peso": 0.652,
+                        "fabricante": "TUNICOTEX GROUP SARL,TUNISIA,SOLIMAN,EX,EX,ROUTE DE GROMBALIA KM 1,8020"
+                    },
+                    {
+                        "referencia": "L20939C00013N0107",
+                        "quantidade": 4.0,
+                        "valor": 5306.0,
+                        "peso": 1.604,
+                        "fabricante": "NUOVA CONFEZIONE SRL,ITALIA,MAGGIORE,EX,EX,UNIPERSONALEVIA MONTE ROSA,6"
+                    },
+                    {
+                        "referencia": "L209A5D00010N0575",
+                        "quantidade": 1.0,
+                        "valor": 1708.7,
+                        "peso": 0.836,
+                        "fabricante": "SC NUOVI ORIZZONTI S.R.L.,ROMENIA,HUNEDOARA,EX,EX,STR. ARMATEI,34"
+                    },
+                    {
+                        "referencia": "L209B5I00002M9615",
+                        "quantidade": 1.0,
+                        "valor": 1789.2,
+                        "peso": 0.836,
+                        "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+                    },
+                    {
+                        "referencia": "L209B5I00002N0682",
+                        "quantidade": 1.0,
+                        "valor": 1253.7,
+                        "peso": 0.836,
+                        "fabricante": "ARTIGIANI VENEZIANI,ITALIA,FOSSO,EX,EX,VIA PRIMA STRADA 12,30030"
+                    }
+                ]
+            },
+            {
+                "invoice": "INVOICE",
+                "itens": [
+                    {
+                        "referencia": "REFERENCIA2",
+                        "quantidade": 0.0,
+                        "valor": 0.0,
+                        "peso": 0.0,
+                        "fabricante": "Fabricante"
+                    }
+                ]
+            }
+        ],
+        "faturas": [
+            {
+                "arquivo": "FX011781 - FATURA.pdf",
+                "conteudo_extraido": "INDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP, SOC.: EURO 15.000.000,00 Azionista Unico\n\nP. Iva IT04804070961 Code 04804070961\n\nC.C.ILA.A. MILANO 04804070961/2005 REA. MILANO MI - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.8.) FAX +39 049 9386658\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. E F GEH\nB8536 000 ITAIM BIBI - SAO PAULO\n\nNumber Date Client Code\n2026 FX 011781 23/04/2026 C125858\n: 6 RETA\n\nMONCLER BRASILE\n\n341 PAYMENT AT 90\nDAYS E.0.M.+15 DAYS\n\nit C.Vat\n23/04/2026\n\nDelivery: 9SECC1001 MONCLER BRASIL COMERCIO DE MODA E Delivery N.: MF011/2026/B/51870\nACCESSORIOS LTDA Ref.doc. Dated\nSHOP.JK IGUATEMI-AVEN.JUSCELINO\nKUBITSCHEK, 2041\n04543-011 LOJA N.107,PISO TERREO, SAN\n\nPAULO/SP\nBRAZIL\nTrade Term DAP as per ICC Incoterms® 2020 Carrier: VENTANA SERRA SPA\nOrd. No 2025 2/09/104727 REPLENISHMENT\nK2-096-16000-03-59911 CAMLEZ SHIRT JACKET NR 1,00 4.766,30 0,00 4.766,30 15\n\nBASE FABRIC: 100%VIRGIN WOOL LINING: 100%POLYESTER DETAILS PADDING: 100%POLYESTER 1\nMATERIAL: 100%POLYAMIDE/NYLON 2 MATERIAL: 63%POL YAMIDE/NYLON 17%ELASTANE\nNom. 62022000 MONCLER Made in ITALY\n\nOrd. No 2025 2/09/104728 REPLENISHMENT\nK2-098-1A000-63-53071 66 ARMONIQUES JACKET NR 1,00 3.796,10 0,00 3.796,10 15\n\nBASE FABRIC: 100%POLYAMIDE/NYLON LINING: 100%POL YAMIDE/NYLON LINING 1: SS%POLYESTER\n34%POLYAMIDEINYLON 11%ELASTANE DETAILS PADDING: 100%POLYESTER 1 MATERIAL:\n\n83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62024010 MONCLER Made In ROMANIA\nK2-098-1A000-63-53071 ARMONIQUES JACKET NR 5,00 3.796,10 0,00 18.980,50 15\n\nBASE FABRIC: 100%POL YAMIDE/NYLON LINING: 100%POLYAMIOE/NYLON LINING 1: SS®POLYESTER\n34%POLYAMIDE/NYLON 11%ELASTANE DETAILS PADDING: 100%POLYESTER 1 MATERIAL:\n\n83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62024010 MONCLER Made in ROMANIA\nK2-098-1A000-61-53071 ARMONIQUES JACKET NR 6,00 3.265,50 0,00 19.593,00 15\n\nBASE FABRIC: 100%POLYAMIDE/NYLON LINING: 100%POLYAMIDE/NYLON LINING 1; SS%POLYESTER\n34%POLYAMIDE/NYLON 11%ELASTANE DETAILS PADDING: 100%POLYESTER 1 MATERIAL:\n\n83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62024010 MONCLER Made In ROMANIA\nK2-098-1A000-65-5399D LAMOURA JACKET NR 3,00 3.707,90 0,00 11.123,70 15\n\nBASE FABRIC: 84%POLYAMIDE/NYLON 16%ELASTANE BODY LINING: 95%POLYAMIDE/NYLON\nS%ELASTANE SLEEVES LINING: 89%POLYESTER 11%ELASTANE LOWER PART LINING:\n100%POLYESTER DETAILS PADDING: 100%POLYESTER 1 MATERIAL: 66%POLYESTER\n24%POLYAMIDE/NYLON 8%ELASTANE 2 MATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62024090 MONCLER Made In ROMANIA\n\nK2-098-1A000-33-539X6 ANGLIN JACKET NR 4,00 3.707,90 0,00 14.831,60 15\n\nBASE FABRIC: 100%POLYAMIDE/NYLON LINING: 100%POLYESTER HOOD: 100%POLYAMIDE/NYLON\nDETAILS PADDING: 100%POLYESTER 1 MATERIAL: 63%POLYAMIOE/NYLON 17%ELASTANE\n\nComb. Nom. 62024010 MONCLER\n\nitem Trade Disc. Trade Discount Cash Discount Tot. Amount of Goods\n\nExpiry Dates . Tax No Recovery Total Invoice\n\nDate Net Amount Currency Amount\n\nReg. Nº\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP. SOC.: EURO 15.000.000,00 Azionista Unico\n\nP, Iva [T04804070961 Code 04804070961\n\nC.C.LAA. MILANO 04804070961/2005 R.E.A. MILANO Mi - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.8.) FAX +39 049 9386658\n\nINVOICE Page 2\n\nlumber Date ent Code\n2026 FX 011781 23/04/2026 C125858\n\nAgent Code: AG176 RETAIL MONCLER BRASILE\nAG176 RETAIL MONCLER BRASILE\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. E F GEH\npte 36 000 ITAIM BIBI - SAO PAULO\n\n341 PAYMENT AT 90\nDAYS E.0.M.+15 DAYS\n\nK2-098-1A000-29-597ZD BATAILLOUSE JACKET NR 3,00 3.883,60 11.650,80\n\nBASE FABRIC: 100%POLYAMIDE/NYLON LINING: 100%POLYESTER HOOD: 100%POL YAMIDE/NYLON\nCOLLAR: 100%VIRGIN WOOL DETAILS PADDING: 100%POLYESTER 1 MATERIAL:\n83%POLYAMIDEINYLON 17%ELASTANE\n\nComb. Nom. 62024010 MONCLER Made In MOLDOVA\n\nK2-098-2G000-16-5983S SKI SUIT NR 2,00 2.737,00 0,00 5.474,00 15\n\nBASE FABRIC: 68%POLYESTER 24%POLYAMIDE/NYLON 8%ELASTANE FRONT LINING:\nB9X%POLYESTER 11%ELASTANE YOKE: 100%POLYAMIDE/NYLON FRONT: 100%POLYAMIDE/NYLON\nDETAILS PADDING: 100%POLYESTER 1 MATERIAL: 100%POLYAMIDE/NYLON\n\nComb. Nom. 62112000 MONCLER Made In ROMANIA\n\nK2-098-1A000-51-5985N TOLIMA JACKET NR 5.00 4.236,40 0,00 21.182,00 15\n\nBASE FABRIC: 87%POLYESTER 13%ELASTANE BODY LINING: B9%POLYESTER 11%ELASTANE\nLOWER PART LINING: 100%POLYESTER COLLAR: 87%POLYAMIDE/NYLON ISRELASTANE DETAILS\nPADDING: TOO PO Na! MATERIAL: 83%POLYAMIDE/NYLON 17%ELASTAN\nComb. N 62024010 MONCLER\n\nK2-098-1A000-08-598E0 NISENE JACKET NR\n\n10.327,80\n\n3,00\n\nBASE FABRIC: 100%POLYAMIDE/NYLON LINING: 100%POLYESTER DETAILS PADDING:\n100%POLYESTER 1 MATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE LEATHER EXTERIOR:\n100%REAL LEATHER\n\nComb. Nom. 62024090 MONCLER Made in ROMANIA\nK2-098-2G000-01-598RR SKI TROUSERS NR 2,00 2.383,50 0,00 4.767,00 15\n\nBASE FABRIC: 100%COTTON LINING: 89%POLYESTER 11%ELASTANE LINING 1:\n100%POLYAMIDE/NYLON LOWER PART LINING: 100%POLYAMIDE/NYLON PADDING:\n\n100%POLYESTER 1 MATERIAL: 100%POLYAMIDE/NYLON\n\nComb. Nom. 61045200 MONCLER Made In ROMANIA\n\nYUNQUE JACKET NR 2,00 4.412,80\n\nK2-098-1A000-01-598RR 8.825,60\n\nBASE FABRIC: 100%COTTON LINING: 100%POLYESTER HOOD: JOO%ROLVAMIOEINYLON DETAILS\nPADDING: 100%POLYESTER 1 MATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62023090 MONCLER Made In ROMANIA\n\nK2-098-8G000-12-80093 ZIP UP CARDIGAN NR 4,00 989,80 0,00 3.959,20 15\n\nBASE FABRIC: 93%POLYESTER 7 %ELASTANE COLLAR: 93%POLYESTER 7%ELASTANE COLLAR\nUNING: 93%POLYESTER 7%ELASTANE 1 MATERIAL: 7S%POL YAMIDE/NYLON 25%ELASTANE LINING:\n\n8S%POLYESTER 15%ELASTANE\nComb. Nom. 61103099 MONCLER Made in ITALY\nK2-098-8G000-17-80093 ZIP UP CARDIGAN NR 6,00 1.325,10 0,00 7.950,60 15\n\nBASE FABRIC: 93%POLYESTER 7%ELASTANE 1 MATERIAL: 100%POLYAMIDE/NYLON 2 MATERIAL:\n93%POLYESTER 7%ELASTANE 3 MATERIAL: 75%POLYAMIDE/NYLON 25%ELASTANE LINING:\n100%POLYESTER DETAILS PADDING: 100%POLYESTER\n\nComb. Nom, 61023090 MONCLER Made In ROMANIA\n\nK2-098-86000-18-80093 ZIP UP CARDIGAN NR 7,00 1.395,10\n\n9.765,70\n\nBASE FABRIC: 83%POLYESTER 7%ELASTANE OUTER FRONT: 100%POLYAMIDE/NYLON FRONT\nLINING: 100%POLYESTER HOOD: 100%POLYAMIDE/NYLON HOOD LINING: 100%POLYAMIDE/NYLON\nComb. Nom. 62024010 MONCLER Made In MOLDOVA\n\n| Amount | Item Trade Disc. Trade Discount Cash Discount Tot. Amount of Goods | Fees\n\nExpiry Dates\n\nDate Net Amount\n\nBalance to be Paid\n\nNº Letter\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP. SOC.: EURO 15.000.000,00 Azionista Unico\n\nP. Iva (704904070961 Code 04804070961\n\nCCIAA. MILANO 04804070961/2005 R.E.A. MILANO MI - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.a.) FAX +39 049 8366658\n\number Date ent Code\n2026 FX 011781 23/04/2026 C125858\n\nAgent Code: AG176 RETAIL MONCLER BRASILE\n\nooo 8 CARISMA COMERCIAL LTDA\n\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. EF GEH\nRR ITAIM BIBI - SAO PAULO\n\n341 PAYMENT AT 90\nDAYS E.0.M.+15 DAYS\n\nDiscounts\n\nK2-098-8H000-03-899J0\n\nLEGGINGS NR 1.380,40\n\nBASE FABRIC: 88%POLYESTER 12%ELASTANE\nComb. Nom. 61046300 MONCLER Made In ITALY\n\nK2-098-86000-19-899J0 SWEATSHIRT NR 4,00 813,40 0,00 3.253,60 15\n\nBASE FABRIC: 88%POLYESTER 12%ELASTANE 1 MATERIAL: 88%POLYESTER 12%ELASTANE\nComb. Nom. 61103099 MONCLER Made In PORTUGAL\n\nK2-098-8G000-10-899J0 T-NECK NR 4,00 707,00 0,00 2.828,00 15\n\nBASE FABRIC: 88%POLYESTER 12XELASTANE 1 MATERIAL: 75%POLYAMIDE/NYLON 25%ELASTANE\nComb. Nom. 61103099 MONCLER Made In PORTUGAL\n\nK2-098-8G000-22-899ML ZIP UP CARDIGAN NR 3,00 1.500,80 0,00 4.502,40 15\n\nBASE FABRIC: 97%POLYESTER 3%ELASTANE FRONT LINING: 100%POLYESTER HOOD:\n97%POLYESTER 3%ELASTANE HOOD LINING: 100%POLYESTER DETAILS PADDING:\n100%POLYESTER\n\nComb. Nom. 61023090 MONCLER Made In ROMANIA\n\nK2-098-8P000-02-89B08 TOP NR 4,00 1.148,70 0,00 4.594,80 15\n\nBASE FABRIC: 80%POLYESTER 10%ACRYLIC 10%VISCOSE DETAILS PADDING: 100%POLYESTER\nComb. Nom. 61062000 MONCLER Made In ITALY\n\nK2-098-1A000-40-89B4W AYLES BOMBER NR 3,00 3.001,60 0,00 9.004,80 15\n\nBASE FABRIC: 100%POLYESTER LINING: 100%POLYESTER DETAILS PADDING: 100%POLYESTER 1\nMATERIAL: 100%VIRGIN WOOL 2 MATERIAL: 100%POLYAMIDEINYLON\nComb. Nom. 62024010 MONCLER Made In ITALY\n\nK2-098-9F000-03-A9462 T-NECK NR 6,00 973,00 0,00 5.838,00 15\n\nBASE FABRIC: 95%VIRGIN WOOL S%POLYESTER 1 MATERIAL: 55%POLYESTER\n34%POLYAMIDE/NYLON 11%ELASTANE\nComb. Nom. 61101190 MONCLER Made In MOLDOVA\n\nK2-098-5M000-03-M7490 BELT BAG NR 1,00 1.135,40 0,00 1.135,40 15\n\nOUTER: LOO%POLYAMIDEINYLON LINING: 100%POLYAMIDE/NYLON LEATHER EXTERIOR: 100%REAL\n\nComb. Nom. 42022290 MONCLER Made In ROMANIA\nK2-098-2G000-07-M7656 SKI SUIT NR 2,00 3.353,70\n\nBASE FABRIC: 48%POLYESTER 33%POLYAMIDE/NYLON 19%ELASTANE LINING: B9%POLYESTER\n11%ELASTANE LOWER PART LINING: 100%POL YAMIDE/NYLON DETAILS PADDING: 100%POLYESTER\n1 MATERIAL: 100%POLYESTER 2 MATERIAL: 100%POLYAMIDE/NYLON 3 MATERIAL:\n63%POLYAMIDE/NYLON 17%ELASTANE LEATHER EXTERIOR: 100%REAL LEATHER\nb. Nom. 62112000 MONCLER Made In ROMANIA\n\nK2-098-9C000-03-M7948 CREW NECK NR 6,00 1.500,80 0,00 9.004,80 15\n\nBASE FABRIC: 68% VIRGIN WOOL 25%POLYAMIDE/NYLON 6%SILK 1%ELASTANE YOKE: 74%WOOL\n13%POLYAMIDEINYLON S%ALPACA 3KSILK 1%ELASTANE 1 MATERIAL: 73%WOOL\n13%POLYAMIDEINYLON 10%ALPACA 3%SILK 1%ELASTANE\n\nComb. Nom, 61101190 MONCLER Made In ITALY\n\n| Amount | item Trade Disc. Trade Discount Cash Discount Tot. Amount of Goods\n\nExpiry Dates C.vat  VatRate Taxable Tax No Recovery | otal Invoice\n\nDate Net Amount Currency Amount\n\nCurrency Amount\n\nCurrency Amount\n\nTax Exemption\n\nNº Letter Reg. Nº\n\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP. SOC.: EURO 185.000.000,00 Azionista Unico\n\nP. Iva (704804070961 Code 04804070961\n\nCCAAA, MILANO 04804070961/2005 R.E.A. MILANO Mi - 1773344\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PO)\nTELEFONO +39 049 9323111 (r.a.) FAX +39 049 9386656\n\nage 4\nNumber Date ient Code\n2026 FX 011781 23/04/2026 C125858\n\nAgent Code: AG176 RETAIL MONCLER BRASILE\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. EF GEH\npasse 000 ITAIM BIBI - SAO PAULO\n\ntarting from\n23/04/2026\n\n341 PAYMENT AT 90\n\nDAYS E.0.M.+15 DAYS\n\n004 00002\n\nK2-098-5M000-05-M8316 BELT BAG NR 1,00 872,20 0,00 872,20 15\n\nOUTER: 87%POLYAMIDE/NYLON 13%ELASTANE LINING: 100%POLYAMIDE/NYLON LEATHER\n\nEXTERIOR: 100%REAL LEATHER\nComb. Nom. 42022290 MONCLER Made In ROMANIA\nOrd. No 2025 2/09/104729 REPLENISHMENT\nK2-097-1A000-50-539X6 ISORNO JACKET NR 6,00 3.178,00 0,00 19.068,00 15\n\nBASE FABRIC: 100%POLYAMIDE/NYLON LINING; 100%POLYESTER DETAILS PADOING:\n100%POLYESTER 1 MATERIAL: 100%POLYAMIDE/NYLON 2 MATERIAL: 83%POLYAMIDEINYLON\n\n17% ELASTANE\nComb. Nom. 62014010 MONCLER Made In ROMANIA\nK2-097-1G000-10-54AL0 GELT SHIRT JACKET NR 3,00 2.471,00 0,00 7.413,00 15\n\nBASE FABRIC: 98KCOTTON 2%ELASTANE LINING: 100%POL YESTER DETAILS PADDING:\n\n100%POLYESTER\nComb, Nom. 62013010 MONCLER Made In ROMANIA\nK2-097-1G000-11-5966Y GELT SHIRT JACKET NR 5,00 2.648,10 0,00 13.240,50 15\n\nBASE FABRIC: 100%VIRGIN WOOL LINING: 100%POLYESTER DETAILS PADDING: 100%POLYESTER\nComb. Nom. 62012000 MONCLER Made In ROMANIA\n\nK2-097-1A000-16-597MO LAMBIR JACKET NR 4,00 3.265,50 0,00 13.062,00 15\n\nBASE FABRIC: 100%POLYESTER LINING: 100%POLYESTER PADDING: 100%POLYESTER 1 MATERIAL:\n83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62014090 MONCLER Made In ROMANIA\n\nK2-097-1A000-01-597MO MARGUNS JACKET NR 3,00 3.883,60 0,00 11.650,80 15\n\n100%POLYESTER\nComb. Nom. 62014090 MONCLER Made In CHINA\n\nK2-097-2G000-01-597MO SKI TROUSERS NR 4,00 2.118,90 0,00 8.475,60 15\n\nBASE FABRIC: 100%POLYESTER LINING 1: 89%POLYESTER 11%ELASTANE LINING 2:\n100%POLYAMIDE/NYLON LOWER PART LINING: 100%POL YAMIDE/NYLON PADDING:\n100XPOLYESTER 1 MATERIAL: 100%POLYAMIDE/NYLON\n\nComb. Nom. 62034919 MONCLER Made In CHINA\n\nK2-097-1A000-18-597S3 ANGREN JACKET NR 4,00 3.707,90 0,00 14.831,60 15\n\nBASE FABRIC: 84%POLYAMIDE/NYLON 16%ELASTANE LINING: 84%POLYAMIDE/NYLON\n16G%ELASTANE 1 MATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62014010 MONCLER Made In ROMANIA\n\nK2-097-1A000-07-597WG ELGON JACKET NR 3,00 4.412,80 0,00 13.238,40 15\n\nBASE FABRIC: 98%COTTON 2%ELASTANE LINING: 100%POLYESTER HOOD:\n100%POLYAMIDE/NYLON DETAILS PADDING: 100%POLYESTER 1 MATERIAL: 100%POLYESTER 2\n\nMATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE\n\nComb. Nom. 62013090 MONCLER Made In ROMANIA\n\n[ Amount | item Trade Disc. Trade Discount Cash Discount Tot. Amount of Goods\n\nExpiry Dates Tax No Recovery | Total Invoice\n\n= -\n\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENOHAL, 47 20144 MILANO\n\nCAP. SOC.: EURO 15.000.000,00 Azionista Unico\n\nP. Iva 1T04804070961 Code 04804070961\n\nC.C.1.A.A. MILANO 04804070961/2005 R.E.A. MILANO MI - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.a.) FAX +39 049 9386658\n\nINVOICE\n\nNumber Date lient Code\nAgent Code: AG176 RETAIL MONCLER BRAS\nAgency Code: AG176 RETAIL MONCLER BRASILE\n\nOMEN\n23/04/2026\n\n341 PAYMENT AT 90\n000\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. EF GEH\nDO ITAIM BIBI - SAO PAULO\n\nDAYS E.0.M.+15 DAYS\n\nK2-097-1A000-48-597X6\n\nHERS JACKET\n\nBASE FABRIC: 100%POLYAMIDE/NYLON LINING: 100%POLYESTER DETAILS PADDING:\n100%POLYESTER 1 MATERIAL: 100%POLYESTER 2 MATERIAL: 83%POL YAMIDE/NYLON\n\n17%ELASTANE\nComb. Nom. 62014010 MONCLER Made In ROMANIA\nK2-097-1G000-01-S98RR CROATAN SHIRT NR 3,00 4.060,70 0,00 12.182,10 15\n\nBASE FABRIC: 100%COTTON LINING: 100%POLYESTER SLEEVES LINING: 89%POLYESTER\n11%ELASTANE HOOD: 100%POL YAMIDE/NYLON COLLAR: 100%COTTON DETAILS PADDING:\n\n100%POLYESTER 1 MATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE\n\nComb, Nom. 62013010 MONCLER Made In ROMANIA\n\nK2-097-2G000-03-598RR SKI TROUSERS NR 4,00 2.383,50 0,00 2.383,50 15\n\nBASE FABRIC: 100%COTTON LINING: 89%POLYESTER 11 %ELASTANE LINING 1:\n100%POLYAMIDE/NYLON LOWER PART LINING: 100%POLYAMIDE/NYLON PADDING:\n100%POLYESTER 1 MATERIAL: 100%POLYAMIDE/NYLON\nComb, Nom. 62034231\n\nMONCLER Made In ROMANIA\nK2-097-1A000-03-598RS LANGTANG JACKET NR 3,00 3.883,60 0,00 11.650,80 15\n\nBASE FABRIC: 86%COTTON 14%POLYAMIDE/NYLON LINING 1: 8S%POLYAMIDE/NYLON\n15%ELASTANE YOKE: 100%POLYESTER 1 MATERIAL: 87%POLYAMIDE/NYLON 13%ELASTANE 2\nMATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62013010\n\nMONCLER Made In ROMANIA\nK2-097-8G000-15-80093 SWEATSHIRT NR 7,00 707,00 0,00 4.949,00 15\n\nBASE FABRIC: 93%POLYESTER 7%ELASTANE 1 MATERIAL: 75%POLYAMIDE/NYLON 25%ELASTANE\nComb. Nom. 61103091 MONCLER Made In ITALY\n\nK2-097-8G000-23-80093 SWEATSHIRT NR 11,00 954,80 0,00 10.502,80 15\n\nBASE FABRIC: 93%POLYESTER 7%ELASTANE 1 MATERIAL: 93%POLYESTER 7%ELASTANE\nComb. Nom. 61103010 MONCLER Made In ITALY\n\nK2-097-8G000-24-80093 ZIP UP CARDIGAN NR 20,00 989,80 0,00 19.796,00 15\n\nBASE FABRIC: 93%XPOLYESTER 7%ELASTANE 1 MATERIAL: 100%POLYAMIDE/NYLON 2 MATERIAL:\n75%POLYAMIDE/NYLON 25%ELASTANE DETAILS PADDING: 100%POLYESTER\nComb. Nom. 61103091 MONCLER Made In ITALY\n\nK2-097-8G000-02-809EG SWEATSHIRT NR 12,00 1.395,10 0,00 16.741,20 15\n\nBASE FABRIC: 97%POLYESTER 3%ELASTANE 1 MATERIAL: 97%POLYESTER 3%ELASTANE 2\nMATERIAL: 97%POLYESTER 3%ELASTANE 3 MATERIAL: 93%POLYESTER 7%ELASTANE 4 MATERIAL:\n75%POLYAMIDE/NYLON 25%ELASTANE LINING: 100%POLYAMIDE/NYLON COLLAR LINING:\n97%POLYESTER 3%ELASTANE DETAILS PADDING: 100%POLYESTER\n. Nom, 61103091 MONCLER Made In PORTUGAL\n\nK2-097-8G000-01-809EG VEST NR 4,00 1.271,90 0,00 5.087,60 15\n\nBASE FABRIC: 97%POLYESTER 3%ELASTANE 1 MATERIAL: 97%POLYESTER 3%ELASTANE 2\nMATERIAL: 93%POLYESTER 7%ELASTANE LINING: 100%POLYAMIDE/NYLON COLLAR LINING:\n\n97%POLYESTER 3%ELASTANE DETAILS PADDING: 100%POLYESTER\n\nComb. Nom. 61103001 MONCLER Made In PORTUGAL\n\n| Amount item Trade Disc. Trade Discount Cash Discount Tot. Amount of Goods | Fees\nExpiry Dates C.Vat Vat Rate Taxable Tax No Recovery Do Totalinvolce\n\nDate Net Amount Currency Amount\n\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP. SOC.: EURO 15,000.000,00 Azionista Unico\n\nP. Iva 1T0480407096 1 Code 04804070961\n\nC.C.LA.A. MILANO 04804070961/2005 R.E.A. MILANO MI - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.8.) FAX +39 049 8386658\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. E F GEH\nDEDO ITAIM BIBI - SAO PAULO\n\n341 PAYMENT AT 90\nDAYS E.0.M.+15 DAYS\n\nK2-097-8G000-28-8991G HOODIE SWEATER 6,00 1.219,40 0,00 7.316,40\n\nBASE FABRIC: SZ%POLYESTER 39%POLYAMIDE/NYLON S%ELASTANE HOOD: S2%POLYESTER\n\n39%POLYAMIDE/NYLON S%ELASTANE HOOD LINING: 52%POL YESTER 39%POLYAMIDE/NYLON\n\nS%ELASTANE 1 MATERIAL: 75%POLYAMIDE/NYLON 25%ELASTANE\n\nComb. Nom. 61103091 MONCLER Made In TURKEY\n\nK2-097-8G000-27-8991G ZIP UP CARDIGAN NR 41,00 1.747,90 0,00 19.226,90 15\n\nBASE FABRIC: S2%POLYESTER 39%POLYAMIDE/NYLON S%ELASTANE 1 MATERIAL:\n100%POLYAMIDE/NYLON 2 MATERIAL: 100%POLYAMIDE/NYLON 3 MATERIAL:\n75%POLYAMIDEINYLON 25%ELASTANE LINING; 100%POLYESTER COLLAR LINING:\n100%POLYAMIDE/NYLON DETAILS PADDING: 100%POLYESTER\n\nComb, Nom. 61013090 MONCLER Made In ROMANIA\n\nK2-097-8G000-20-899J0 SWEATSHIRT NR 2,00 707,00 0,00 1.414,00 15\n\nBASE FABRIC: 88%POLYESTER 12%ELASTANE 1 MATERIAL: 75%POLYAMIDE/NYLON 25%ELASTANE\nComb. Nom. 61103010 MONCLER Made in PORTUGAL\n\nK2-097-86000-21-899J0 SWEATSHIRT NR 5,00 813,40 0,00 4.067,00 15\n\nBASE FABRIC: 88%POLYESTER 12%ELASTANE 1 MATERIAL: 75%POLYAMIDEINYLON 25%ELASTANE\nComb. Nom. 61103010 MONCLER Made In PORTUGAL\n\nK2-097-8G000-19-89AK8 ZIP UP CARDIGAN NR 13,00 1.500,80 0,00 19.510,40 15\n\nBASE FABRIC: 100%POLYESTER 1 MATERIAL: 100%POLYESTER LINING: 100%POLYESTER HOOD:\n100%POLYESTER HOOD LINING: 100%POLYESTER DETAILS PADDING: 100%POLYESTER\nComb. Nom. 61103091 MONCLER Made in ROMANIA\n\nK2-097-8D000-01-89AW1 LS T-SHIRT NR 3,00 690,20 0,00 2.070,60 15\n\nBASE FABRIC: 95%COTTON S%ELASTANE 1 MATERIAL: 100%POLYAMIDE/NYLON DETAILS PADDING:\n\n100%POLYESTER\nComb. Nom. 61091000 MONCLER Made In TURKEY\nK2-097-8C000-01-89AW1 SS T-SHIRT NR 9,00 478,10 0,00 4.302,90 15\n\nBASE FABRIC: 9S%COTTON SXELASTANE\nComb. Nom. 61091000 MONCLER Made in TURKEY\n\nK2-097-8C000-11-89AZ9 SS T-SHIRT NR 4,00 478,10 0,00 1.912,40 15\n\nBASE FABRIC: 100%COTTON\nComb. Nom. 61091000 MONCLER Made in TURKEY\n\nK2-097-8C000-09-89AZ9 SS T-SHIRT NR 6,00 548,80 0,00 3.292,80 15\n\nBASE FABRIC: 100%COTTON\nComb. Nom. 61091000 MONCLER Made tn TURKEY\nK2-097-8H000-01-89B08 SWEAT BOTTOMS NR 5,00 954,80 0,00 4.774,00 15\n\nBASE FABRIC: BO%POLYESTER 10%ACRYLIC 10%VISCOSE\n\n. Nom. 61034300 MONCLER Made In ITALY\n\n[| Amount | Item Trade Disc. Trade Discount Cash Discount Tot. Amount of Goods\n\nExpiry Dates C.Vat Vat Rate Taxable Tax No Recovery | Total invoice\n\nCurrency Amount\n\nReg. N°\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP. SOC.: EURO 15.000.000,00 Azionista Unico\n\nP. Iva ITO4804070961 Code 04804070961\n\nC.CJAA. MILANO 04804070961/2005 R.E.A. MILANO MI - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.8.) FAX +39 049 9386658\n\nNumber Date ent Code\n2026 FX 011781 23/04/2026 | case |\nAgent Code: AG176 RETAIL MONCLER BRASILE\nAgency Code: AG176 RETAIL MONCLER BRASILE\n‘erm of Payment ing from\n\n341 PAYMENT AT 90\nDAYS E.0.M.+15 DAYS\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. EF GEH\n01536 000 ITAIM BIBI - SAO PAULO\n\n23/04/2026\n\n00411210000:\n\node\n\nK2-097-8P000-01-89B08 TOP\n\nBASE FABRIC: 80%POLYESTER 10%ACRYLIC 10%VISCOSE 1 MATERIAL: 100%POLYESTER LINING:\n100%POLYAMIDE/NYLON DETAILS PADDING: 100%POLYESTER\nComb, Nom. 61052010 MONCLER Made In ITALY\n\nK2-097-8G000-09-89808 ZIP UP CARDIGAN NR 6,00 1.747,90 0,00 10.487,40 15\n\nBASE FABRIC: 80%POLYESTER 10%ACRYLIC 10%VISCOSE 1 MATERIAL: 100%COTTON HOOD:\n100%COTTON LINING: 100%POLYAMIDE/NYLON HOOD LINING: SO%POLYESTER 10%ACRYLIC\n10%VISCOSE DETAILS PADDING: 100%POLYESTER\n\nComb, Nom. 61013010 MONCLER Made In ITALY\n\nK2-097-98000-08-C9043 CARDIGAN NR 7,00 1.943,20 0,00 13.602,40 15\n\nOUTER FRONT: 100%POLYAMIDE/NYLON BASE FABRIC: 100%POLYESTER HOOD LINING:\n100%POLYESTER FRONT LINING: 100%POLYESTER HOOD: 100%POLYAMIDE/NYLON 1 MATERIAL:\n\nSSXPOLYESTER 34%POLYAMIDE/NYLON 11%ELASTANE 2 MATERIAL: 83%POLYAMIDE/NYLON\n\nComb. Nom. 61043010 MONCLER Made In ROMANIA\n\nK2-097-9B000-09-M 1122 CARDIGAN NR 6,00 1.660,40 0,00 9.962,40 15\n\nOUTER FRONT: 100%POLYAMIDE/NYLON BASE FABRIC: 95%VIRGIN WOOL 5XPOLYESTER FRONT\nLINING: 100%POLYESTER COLLAR: 100%POLYAMIDE/NYLON\nComb. Nom. 61013090 MONCLER Made In TURKEY\n\nK2-097-98000-10-M1122 CARDIGAN NR 11,00 1.747,90 0,00 19.228,90 15\n\nBASE FABRIC: 95%VIRGIN WOOL S%POLYESTER YOKE LINING: 100%POLYAMIDEINYLON DETAILS\nPADDING: 100%POLYESTER 1 MATERIAL: 100%POLYAMIDE/NYLON 2 MATERIAL:\n80%POLYAMIDE/NYLON 20%ELASTANE\n\nComb. Nom. 61101130 MONCLER Made In MOLDOVA\n\nK2-097-9C000-04-M1122 CREW NECK NR 3,00 1.395,10 0,00 4.185,30 15\n\nBASE FABRIC: 95%VIRGIN WOOL S%POLYESTER 1 MATERIAL: 100%POL YAMIDE/NYLON\nComb, Nom. 61101130 MONCLER Made In MOLDOVA\n\nK2-097-98000-02-M1124 CARDIGAN NR 4,00 1.943,20 0,00 7.772,80 15\n\nOUTER FRONT: 100%POLYAMIDE/NYLON BASE FABRIC: 100%POLYESTER YOKE LINING:\n\n100%POLYESTER FRONT LINING: 100%POLYESTER COLLAR: 100%POLYAMIDE/NYLON DETAILS\n\nPADDING: 100%POLYESTER 1 MATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE\n\nComb. Nom. 61013090 MONCLER Made In MOLDOVA\n\nK2-097-9F000-01-M1241 T-NECK NR 9,00 1.747,90 0,00 15.731,10 15\n\nBASE FABRIC: 100%VIRGIN WOOL DETAILS PADDING: 100XPOLYESTER 1 MATERIAL:\n\n100%POLYAMIDE/NYLON\nComb. Nom. 61101130 MONCLER Made In ITALY\nK2-097-1A000-05-M7200 GUNUNG JACKET NR 5,00 3.442,60 0,00 17.213,00 15\n\nBASE FABRIC: 87%POLYAMIDE/NYLON 13%ELASTANE LINING 1: 85%POLYAMIDE/NYLON\n1S%ELASTANE 1 MATERIAL: 83%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62024010 MONCLER Made In CHINA\n\nitem Trade Disc. Trade Discount Cash Discount Tot. Amount of Goods\n\npiry Dates . Total Invoice\n\nDate Net Amount\n\n[—__BalancetobePad\n\n| Currency Amount\n\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP, SOC.: EURO 15.000.000,00 Azionista Unico\n\nP. Iva IT04804070961 Code 04804070961\n\nC.C.I.AA. MILANO 04804070961/2005 R.E.A. MILANO MI - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.a.) FAX +39 049 9386658\n\nE\number Date Client Code\n\nan\n\nAgent Code: AG176 RETAIL MONCLER BRASILE\n\nAgency Code: AG176 RETAIL MONCLER BRASILE\n\nerm of Paymen\n\n341 PAYMENT AT 90\nDAYS E.0.M.+15 DAYS\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. EF GEH\nBA536 000 ITAIM BIBI - SAO PAULO\n\nL\n\node 00411210000253\n\nUn. Pr.Disc% Discounts\n\nK2-097-2G000-09-M7200 SK! TROUSERS NR 5,00 2.207,80 0,00 11.039,00 15\n\nBASE FABRIC: 87%POLYAMIDE/NYLON 13%ELASTANE LINING 1: B9%POLYESTER 11 XELASTANE\nLINING 2: 100%POLYAMIDE/NYLON LOWER PART LINING: 100%POL YAMIDE/NYLON PADDING:\nJOO%POLYESTER 1 MATERIAL: 100%POLYAMIDE/NYLON\n\nComb. Nom. 62034319 MONCLER Made in ROMANIA\n\nK2-097-9C000-02-M7730 CREW NECK NR 10,00 1.729,70 0,00 17.297,00 15\n\nBASE FABRIC: 98%VIRGIN WOOL 2%VISCOSE\n\nComb, Nom. 61101130 MONCLER Made In ROMANIA\nOrd. No 2025 2/09/104743 REPLENISHMENT\nK2-098-1A000-61-53071 ARMONIQUES JACKET NR 1,00 3.265,50 0,00 3.265,50 15\n\nBASE FABRIC: 100%POLYAMIDE/NYLON LINING: 100%POLYAMIDE/NYLON LINING 1: 55%POLYESTER\n34%POLYAMIDE/NYLON 11%ELASTANE DETAILS PADDING: 100%POLYESTER 1 MATERIAL:\n63%POLYAMIDE/NYLON 17%ELASTANE\nComb. Nom. 62024010\n\nMONCLER Made in ROMANIA\nOrd. No 2025 2/09/104744 REPLENISHMENT\nK2-097-8G000-24-80093 ZIP UP CARDIGAN NR 4,00 989,80 0,00 3.959,20 15\n\nBASE FABRIC: 93%POLYESTER 7%ELASTANE 1 MATERIAL: 100%POLYAMIDEINYLON 2 MATERIAL:\n75%POLYAMIDE/NYLON 25%ELASTANE DETAILS PADDING: 100%POLYESTER\nComb, Nom, 61103001 MONCLER Made In ITALY\n\nK2-097-8G000-27-899IG ZIP UP CARDIGAN NR 1,00 1.747,90 0,00 1.747,90 15\n\nBASE FABRIC: 52%POLYESTER 39%POLYAMIDEINYLON 9%ELASTANE 1 MATERIAL:\n100%POLYAMIDE/NYLON 2 MATERIAL: 100%POLYAMIDEINYLON 3 MATERIAL:\n75%POLYAMIDE/NYLON 25%ELASTANE LINING; 100%POLYESTER COLLAR LINING:\n100%POLYAMIDE/NYLON DETAILS PADDING: 100%POLYESTER\n\nComb, Nom. 61013090 MONCLER Made In ROMANIA\n\nK2-097-8G000-21-899J0 SWEATSHIRT NR 1,00 813,40 0,00 813,40 15\n\nBASE FABRIC: 88%POLYESTER 12%ELASTANE 1 MATERIAL: 75%POLYAMIDE/NYLON 25%ELASTANE\nComb. Nom. 61103010 MONCLER Made In PORTUGAL\n\nK2-097-8G000-19-89AK8 ZIP UP CARDIGAN NR 1,00 1.500,80 0,00 1.500,80 15\n\nBASE FABRIC: 100%POLYESTER 1 MATERIAL: 100%POLYESTER LINING: 100%POLYESTER HOOD:\n100%POLYESTER HOOD LINING: 100%POLYESTER DETAILS PADDING: 100%POLYESTER\nComb. Nom. 61103091 MONCLER Made In ROMANIA\n\nK2-097-98000-09-M1122 CARDIGAN NR 1,00 1.660,40 0,00 1.660,40 15\n\nOUTER FRONT: 100%POLYAMIDE/NYLON BASE FABRIC: 95%VIRGIN WOOL SKPOLYESTER FRONT\nLINING: 100%POLYESTER COLLAR: 100%POL YAMIDE/NYLON\nComb. Nom. 61013090 MONCLER Made In TURKEY\n\nK2-097-9B000-10-M1122 CARDIGAN NR 1,00 1.747,90 0,00 1.747,90 15\n\nBASE FABRIC: 95%VIRGIN WOOL 5%POLYESTER YOKE LINING: 100%POLYAMIDEINYLON DETAILS\nPADDING: 100%POLYESTER 1 MATERIAL: 100%POLYAMIDE/NYLON 2 MATERIAL:\n8O%POLYAMIDEINYLON 20%ELASTANE\n\nComb. Nom. 61101130 MONCLER Made In MOLDOVA\n\nReg. N°\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP. SOC.: EURO 15.000.000,00 Azionista Unico\n\nP. Iva [704804070961 Code 04804070961\n\nC.CLAA MILANO 04804070961/2005 R.E.A. MILANO MI - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.a.) FAX +39 049 9396658\n\nNumber Date Client Code\nAgent Code: AG176 RETAIL MONCLER BRASIL\n\nAgency Code: AG176 RETAIL MONCLER BRASILE\nTerm of Payment tarting from\n\n341 PAYMENT AT 90\nDAYS E.0.M.+15 DAYS\n\nAT. No. ode 00411210000253\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. E F GEH\nDO ITAIM BIBI - SAO PAULO\n\nL\n\n23/04/2026\n\nK2-097-98000-02.M1124 CARDIGAN NR 1,00 1.943,20 0,00 1.943,20 15\n\nOUTER FRONT: 100%POLYAMIDE/NYLON BASE FABRIC: 100%POLYESTER YOKE LINING:\n\n400%POLYESTER FRONT LINING: 100%POLYESTER COLLAR: 100%POLYAMIDE/NYLON DETAILS\n\nPADDING: 100%POLYESTER 1 MATERIAL: 63%POLYAMIDE/NYLON 17%ELASTANE\n\nComb. Nom. 61013090 MONCLER Made In MOLDOVA\n\nK2-097-1A000-05-M7200 GUNUNG JACKET NR 1,00 3.442,60 0,00 3.442,60 15\n\nBASE FABRIC: 87%POLYAMIDE/NYLON 13%ELASTANE LINING 1: 85%POLYAMIDE/NYLON\n1S%ELASTANE 1 MATERIAL: B3%POLYAMIDE/NYLON 17%ELASTANE\nComb, Nom. 62024010 MONCLER Made In CHINA\n\nOrd. No 2025 2/09/104804 REPLENISHMENT\nK2-091-98507-00-A9341 CARDIGAN NR 3,00 1.413,30 0,00 4.239,90 15\n\nOUTER FRONT: 100%POLYAMIDE/NYLON BASE FABRIC: SOXACRYLIC SO%VIRGIN WOOL FRONT\nUNING: 100%POLYAMIDE/NYLON\nComb, Nom. 61103091\n\nMONCLER Made In MOLDOVA\nPackages summary\nPacking Nº packages U.o.M Gross weight Net weight\nGB1 COFANETTO GOH 7 KG 44,18 27,38\nSB1 BOX 4 KG 47,62 42,86\nGC1 COFANETTO GOH 33 KG 167,36 103,31\n$B2 BOX 4 KG 35,26 31,02\nsB3 BOX 1 KG 6,94 6,01\nGC2 COFANETTO GOH 7 KG 20,23 8,75\nSB6 BOX 3 KG 5.34 3.93\nSBS BOX 1 KG 1,58 0,78\nTot 60 328,51 224,04\nRemarks\nFF imposta di bolic assolta ai sensi del D.M. 17 gu no 2014, ove dovuta / Stamp duty. paid pursuant to D.M. June 17, 2014, where due\nPI E FIND HERE BELOW THE BANK DETAILS FOR ARRANGING YOUR PAYMENT:\n\nUNICREDIT SPA - CIB OPERATIONAL BRANCH MILAN\nVia Marco D'Aviano, 5 - Milano\n\nIBAN: IT 54 N 02008 09440 000003929801\n\nSWIFT: UNCRITMM\n\nItem Trade Disc. Trade Discount Cash Discount Tot. Amount of Goods\n\nmem]\nExpiry Dates C.Vat Vat Rate Taxable Tax No Recovery | Total Invoice\n\nDate Net Amount\n\n| Toth  —_ss\n\n[BalancetobePad\n\nCurrency Amount\n\nTax Exemption\n\nN° Letter Reg. N°\nINDUSTRIES S.P.A.\n\nINDUSTRIES S.P.A.\n\nSEDE LEGALE: VIA STENDHAL, 47 20144 MILANO\n\nCAP. SOC.: EURO 15.000.000,00 Azionista Unico\n\nP. Iva [T04804070961 Code 04804070961\n\nC.C.AA MILANO 04804070961/2005 R.E.A. MILANO MI - 1773341\nSEDE OPERATIVA: VIA VENEZIA, 1 35010 TREBASELEGHE (PD)\nTELEFONO +39 049 9323111 (r.2.) FAX +39 049 9386658\n\nINVOICE\n\nNumber Date Client Code\n2026 FX 011781 23/04/2026 C125858\n\nCARISMA COMERCIAL LTDA\nRUA JERONIMO DA VEIGA, 164 - 8 ANDAR CONJ. EF GEH\n04536-000 ITAIM BIBI - SAO PAULO\n\nBRAZIL\nAgent Code: AG176 RETAIL MONCLER BRASIL\nAgency Code: AG176 RETAIL MONCLER BRASILE\nP tarting from\n23/04/2028\n\n341 PAYMENT AT 90\nDAYS E.0.M.+15 DAYS\n\nCode 00411210000253\ntem U.o. Q Un. Pr.Disc% Discounts et Amount Gift C.Vat %\n\nCustoms categories summary\nCategory Weight Weight UA Quantity Qty. UM Value\n42022290 2,000 KG 2NR 2.007,60\n61013010 10,570 KG 13NR 24.089,80\n61013090 15,830 KG 24NR 42.313,60\n61023090 3,300 KG 9NR 12.453,00\n61034300 3,250 KG 5NR 4.774,00\n61045200 1,900 KG 2NR 4.767,00\n61046300 0,380 KG 2NR 1.380,40\n61052010 2,160 KG 3NR 4.132,80\n61062000 2,240 KG 4NR 4.594,80\n61091000 6,070 KG 22NR 11.578,70\n61101130 35,705 KG 34NR 58.188,20\n61101190 4,890 KG 12NR 14.842,80\n61103010 6,820 KG 19 NR 16.797,20\n61103091 35,850 KG 70NR 83.100,50\n61103099 2,920 KG 12NR 10.040,80\n62012000 3,650 KG 5NR 13.240,50\n62013010 7,590 KG 9NR 31.245,90\n62013090 3,300 KG 3NR 13.238,40\n62014010 12,800 KG 47 NR 51.196,60\n62014090 10,000 KG 7NR 24.712,80\n62022000 0,930 KG 1NR 4.766,30\n62023090 2,700 KG 2NR 8.825,60\n62024010 33,300 KG 41NR 132.725,60\n62024090 6,300 KG 6NR 21.451,50\n62034231 0,850 KG 1NR 2.383,50\n62034319 5,500 KG 5NR 11.039,00\n62034919 3,400 KG 4NR 8.475,60\n62112000 4,700 KG 4NR 12.181,40\n\nVAT Summary\n15 Export Art. 8 DPR 633 exchange not taxable\n\nTotal Qty Unit of measure Qty\nNR 338,000\n\nVat Vat Rate Taxable Tax No Recovery | Total Invoice\nNet Amount 45 0% 630.543,90 0,00 | Currency Amount\nExport Art. 8 DPR 633 exchange not taxable | BRL 630.543,90\n. É)\nTotal Gift\n\n| Currency Amount\n\n| BRL 0,00\n= E =\n\nTax Exemption Currency Amount\n\nNº Letter Reg. N°\n\nBRL 630.543,90"
+            }
+        ]
+    }
+}

@@ -7,6 +7,8 @@ from pdf2image import convert_from_path
 from PIL import Image
 from bs4 import BeautifulSoup
 import platform
+import numpy as np
+import cv2
 from backend.state import ocr_job_state
 
 class OCRCancelledException(Exception):
@@ -76,6 +78,66 @@ if TESSERACT_CMD:
 WEBHOOK_URL = os.environ.get('WEBHOOK_URL', "https://n8n-n8n.50okbd.easypanel.host/webhook/44a610ad-8495-4076-8237-2e9e86dd7a0f")
 
 # ================= FUNÇÕES DE APOIO =================
+
+def preprocess_image_cv(pil_img: Image.Image, log_list: list = None) -> Image.Image:
+    """
+    Melhora a precisão do OCR usando OpenCV e Pillow de forma combinada:
+    1. Conversão de qualquer formato para RGB padronizado
+    2. Conversão para tons de cinza
+    3. Redimensionamento inteligente (Lanczos/Cubic) se a imagem for muito pequena
+    4. Remoção de ruído (Gaussian Blur sutil)
+    5. Correção de rotação / alinhamento automático (Deskewing)
+    6. Binarização de alta fidelidade usando o limiar adaptativo de Otsu
+    """
+    try:
+        # Padroniza imagem PIL para RGB para evitar problemas com formatos paletizados (P) ou tons de cinza
+        img_rgb = pil_img.convert('RGB')
+        img_np = np.array(img_rgb)
+        
+        # Converte para tons de cinza
+        gray = cv2.cvtColor(img_np, cv2.COLOR_RGB2GRAY)
+        
+        # 1. Redimensionamento Inteligente (se a largura for menor que 2200px)
+        # O Tesseract exige fontes com altura de 30-40px para boa precisão.
+        h, w = gray.shape[:2]
+        if w < 2200:
+            scale = 2200.0 / w
+            new_w = int(w * scale)
+            new_h = int(h * scale)
+            gray = cv2.resize(gray, (new_w, new_h), interpolation=cv2.INTER_CUBIC)
+            h, w = gray.shape[:2]
+
+        # 2. Correção de Inclinação (Deskewing)
+        # Binariza temporariamente a imagem de forma invertida (texto em branco) para achar os pontos
+        thresh_inv = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)[1]
+        pts = np.column_stack(np.where(thresh_inv > 0))
+        
+        if len(pts) > 0:
+            rect = cv2.minAreaRect(pts)
+            angle = rect[-1]
+            
+            # minAreaRect retorna ângulos no intervalo [-90, 0)
+            if angle < -45:
+                angle = -(90 + angle)
+            else:
+                angle = -angle
+            
+            # Se a inclinação for perceptível e dentro do desvio comum de scan (0.3 a 15 graus), rotaciona
+            if 0.3 < abs(angle) < 15.0:
+                center = (w // 2, h // 2)
+                M = cv2.getRotationMatrix2D(center, angle, 1.0)
+                gray = cv2.warpAffine(gray, M, (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+
+        # 3. Suavização suave e binarização adaptativa de Otsu
+        blurred = cv2.GaussianBlur(gray, (3, 3), 0)
+        _, thresh = cv2.threshold(blurred, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+        
+        # Retorna convertendo de volta para PIL
+        return Image.fromarray(thresh)
+        
+    except Exception as e:
+        log_event(f"Aviso no pré-processamento OpenCV: {e}. Prosseguindo com a imagem original.", "WARNING", log_list)
+        return pil_img
 
 def normalize_ref(ref):
     if not ref or pd.isna(ref) or str(ref).strip() == "": return ""
@@ -238,10 +300,11 @@ def extrair_bruto_faturas_selecionadas(lista_arquivos, log_list=None):
                     ocr_job_state.update(
                         current_file=arq_nome,
                         current_step=f"OCR Faturas ({idx}/{total_arqs})",
-                        message=f"Executando OCR na página {p_idx} de {len(paginas)}..."
+                        message=f"Pré-processando e lendo página {p_idx} de {len(paginas)}..."
                     )
-                    log_event(f"--> Lendo página {p_idx}/{len(paginas)}...", "INFO", log_list)
-                    texto_completo += pytesseract.image_to_string(p, lang='por')
+                    log_event(f"--> Pré-processando e executando OCR na página {p_idx}/{len(paginas)}...", "INFO", log_list)
+                    p_preprocessed = preprocess_image_cv(p, log_list)
+                    texto_completo += pytesseract.image_to_string(p_preprocessed, lang='por+eng')
             else:
                 log_event(f"-> Arquivo de imagem detectado. Iniciando OCR...", "INFO", log_list)
                 ocr_job_state.update(
@@ -250,7 +313,8 @@ def extrair_bruto_faturas_selecionadas(lista_arquivos, log_list=None):
                     message="Executando OCR na imagem..."
                 )
                 with Image.open(caminho) as img:
-                    texto_completo = pytesseract.image_to_string(img, lang='por')
+                    img_preprocessed = preprocess_image_cv(img, log_list)
+                    texto_completo = pytesseract.image_to_string(img_preprocessed, lang='por+eng')
 
             
             caracteres_lidos = len(texto_completo.strip())
@@ -298,6 +362,32 @@ def enviar_para_n8n(dados_planilha, dados_faturas, processo, log_list=None):
         }
     }
     
+    # Salvar payload enviado em arquivos JSON locais para fins de histórico e conferência
+    try:
+        import json
+        from datetime import datetime
+        
+        # Cria a pasta de envios se ela não existir
+        os.makedirs("envios_n8n", exist_ok=True)
+        
+        # Higieniza o nome do processo para evitar caracteres inválidos no nome do arquivo
+        processo_limpo = re.sub(r'[^\w\-]', '_', processo)
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        
+        # Grava o histórico
+        caminho_historico = f"envios_n8n/envio_{processo_limpo}_{timestamp}.json"
+        with open(caminho_historico, "w", encoding="utf-8") as f:
+            json.dump(payload, f, indent=4, ensure_ascii=False)
+            
+        # Grava/sobrescreve o último envio na raiz do projeto
+        caminho_ultimo = "ultimo_envio_n8n.json"
+        with open(caminho_ultimo, "w", encoding="utf-8") as f:
+            json.dump(payload, f, indent=4, ensure_ascii=False)
+            
+        log_event(f"Dados enviados gravados localmente em '{caminho_historico}' e '{caminho_ultimo}'.", "INFO", log_list)
+    except Exception as e:
+        log_event(f"Aviso: Não foi possível salvar os dados JSON localmente: {e}", "WARNING", log_list)
+        
     log_event(f"Preparando envio para o n8n. Payload: {len(planilha_flat)} itens da planilha ({len(planilha_grouped)} agrupados por invoice) e {len(dados_faturas)} faturas.", "INFO", log_list)
     log_event(f"Enviando processo '{processo}' para o webhook do n8n...", "INFO", log_list)
 
